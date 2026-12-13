@@ -1,0 +1,81 @@
+# Real Docker proof: build both images, run the one-origin compose stack
+# (only the web port published), smoke it, restart the API on the same
+# volume, verify persistence, then backup + restore-to-a-new-file inside the
+# API container. Demo provider only: no keys, no secrets, no deployment.
+# Actions is a build/test runner here, never a host for MAGO.
+name: docker-proof
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - "apps/**"
+      - "corpus/attestation_gate.py"
+      - "corpus/attested_lexicon.json"
+      - "corpus/knowledge_base.jsonl"
+      - "docker-compose.yml"
+      - "scripts/smoke_one_origin.py"
+      - ".github/workflows/docker-proof.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  docker-proof:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Build both images
+        run: |
+          docker build -f apps/api/Dockerfile -t mago-api:proof .
+          docker build -t mago-web:proof apps/web
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: API tests (dev requirements, not in the runtime image)
+        run: |
+          python3 -m pip install -r apps/api/requirements-dev.txt
+          python3 -m pytest apps/api/tests -q
+
+      - name: Start one-origin stack
+        run: docker compose up -d --build --wait
+
+      - name: Wait for web origin
+        run: |
+          for i in $(seq 1 60); do
+            curl -fsS http://127.0.0.1:3000/api/health && exit 0
+            sleep 2
+          done
+          docker compose logs
+          exit 1
+
+      - name: One-origin smoke (API port is not published)
+        run: python3 scripts/smoke_one_origin.py run --base http://127.0.0.1:3000 --state /tmp/mago-smoke.json
+
+      - name: Restart API on the same volume and verify persistence
+        run: |
+          docker compose restart api
+          for i in $(seq 1 60); do
+            curl -fsS http://127.0.0.1:3000/api/health && break
+            sleep 2
+          done
+          python3 scripts/smoke_one_origin.py verify --base http://127.0.0.1:3000 --state /tmp/mago-smoke.json
+
+      - name: Backup, refuse overwrite, restore to a new file
+        run: |
+          docker compose exec -T api python scripts/backup_db.py --out /app/data/backup-proof.sqlite3
+          ! docker compose exec -T api python scripts/backup_db.py --out /app/data/backup-proof.sqlite3
+          docker compose exec -T api python scripts/restore_db.py --backup /app/data/backup-proof.sqlite3 --out /app/data/mago-restored-proof.sqlite3
+          ! docker compose exec -T api python scripts/restore_db.py --backup /app/data/backup-proof.sqlite3 --out /app/data/mago.sqlite3
+
+      - name: Logs on failure
+        if: failure()
+        run: docker compose logs
+
+      - name: Stop
+        if: always()
+        run: docker compose down -v
