@@ -1,0 +1,868 @@
+[
+ {
+  "id": "cand-0885",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "لوج"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D9%84%D9%88%D8%AC"
+   }
+  ],
+  "verdict": "tunisian",
+  "lookalike": false,
+  "reason": "Imperative of verb 'to search' (لوّج) in Tunisian."
+ },
+ {
+  "id": "cand-0889",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "لين"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D9%84%D9%8A%D9%86"
+   }
+  ],
+  "verdict": "tunisian",
+  "lookalike": false,
+  "reason": "Conjunction meaning 'until' in Tunisian."
+ },
+ {
+  "id": "cand-0911",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "مزال"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D9%85%D8%B2%D8%A7%D9%84"
+   }
+  ],
+  "verdict": "tunisian",
+  "lookalike": false,
+  "reason": "Used in Tunisian to mean still (doing something)"
+ },
+ {
+  "id": "cand-0917",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "مشك"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D9%85%D8%B4%D9%83"
+   }
+  ],
+  "verdict": "tunisian",
+  "lookalike": false,
+  "reason": "Tunisian contraction meaning 'you are not'"
+ },
+ {
+  "id": "cand-0919",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "مشكم"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D9%85%D8%B4%D9%83%D9%85"
+   }
+  ],
+  "verdict": "tunisian",
+  "lookalike": false,
+  "reason": "Tunisian negative contraction meaning 'you (pl.) are not'"
+ },
+ {
+  "id": "cand-0921",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "مشنا"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D9%85%D8%B4%D9%86%D8%A7"
+   }
+  ],
+  "verdict": "tunisian",
+  "lookalike": false,
+  "reason": "Tunisian negative contraction meaning 'we are not'"
+ },
+ {
+  "id": "cand-0922",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "مشني"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D9%85%D8%B4%D9%86%D9%8A"
+   }
+  ],
+  "verdict": "tunisian",
+  "lookalike": false,
+  "reason": "Tunisian negative contraction meaning 'I am not'"
+ },
+ {
+  "id": "cand-0924",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "مضى"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D9%85%D8%B6%D9%89"
+   }
+  ],
+  "verdict": "msa",
+  "lookalike": false,
+  "reason": "Standard Arabic verb meaning to pass or elapsed"
+ },
+ {
+  "id": "cand-0932",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "مكش"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D9%85%D9%83%D8%B4"
+   }
+  ],
+  "verdict": "tunisian",
+  "lookalike": false,
+  "reason": "Tunisian negative contraction meaning 'you are not'"
+ },
+ {
+  "id": "cand-0933",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "مكمش"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D9%85%D9%83%D9%85%D8%B4"
+   }
+  ],
+  "verdict": "tunisian",
+  "lookalike": false,
+  "reason": "Tunisian word meaning wrinkled or shriveled"
+ },
+ {
+  "id": "cand-0942",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "منى"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D9%85%D9%86%D9%89"
+   }
+  ],
+  "verdict": "msa",
+  "lookalike": false,
+  "reason": "Arabic proper name or wish, typically MSA"
+ },
+ {
+  "id": "cand-0943",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "منيش"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D9%85%D9%86%D9%8A%D8%B4"
+   }
+  ],
+  "verdict": "tunisian",
+  "lookalike": false,
+  "reason": "Tunisian negative contraction meaning 'I am not'"
+ },
+ {
+  "id": "cand-0946",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "مهمش"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D9%85%D9%87%D9%85%D8%B4"
+   }
+  ],
+  "verdict": "tunisian",
+  "lookalike": false,
+  "reason": "Tunisian negative contraction meaning 'he is not'"
+ },
+ {
+  "id": "cand-0947",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "مهوش"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D9%85%D9%87%D9%88%D8%B4"
+   }
+  ],
+  "verdict": "tunisian",
+  "lookalike": false,
+  "reason": "Tunisian negative contraction variant meaning 'he is not'"
+ },
+ {
+  "id": "cand-0948",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "مهيش"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D9%85%D9%87%D9%8A%D8%B4"
+   }
+  ],
+  "verdict": "tunisian",
+  "lookalike": false,
+  "reason": "Tunisian negative contraction variant meaning 'she is not'"
+ },
+ {
+  "id": "cand-0950",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "موش"
+   ],
+   "arabizi": [],
+   "latin": [
+    "mūš"
+   ]
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D9%85%D9%88%D8%B4"
+   },
+   {
+    "name": "EN Wiktionary Swadesh list",
+    "locator": "https://en.wiktionary.org/wiki/Appendix:Tunisian_Arabic_Swadesh_list"
+   }
+  ],
+  "verdict": "tunisian",
+  "lookalike": false,
+  "reason": "Standard Tunisian negative particle (not)"
+ },
+ {
+  "id": "cand-0959",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "ناخذ"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D9%86%D8%A7%D8%AE%D8%B0"
+   }
+  ],
+  "verdict": "tunisian",
+  "lookalike": false,
+  "reason": "Verb form for 'I take', used in Tunisian (though 'nāḫū' is more common, 'nāḫuḏ' exists or is MSA-influenced)."
+ },
+ {
+  "id": "cand-0960",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "ناخو"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D9%86%D8%A7%D8%AE%D9%88"
+   }
+  ],
+  "verdict": "tunisian",
+  "lookalike": false,
+  "reason": "Standard Tunisian verb form for 'I take'."
+ },
+ {
+  "id": "cand-0962",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "ناڥا"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D9%86%D8%A7%DA%A5%D8%A7"
+   }
+  ],
+  "verdict": "unsure",
+  "lookalike": true,
+  "reason": "Ambiguous neologism or proper name, unclear status in Tunisian Derja."
+ },
+ {
+  "id": "cand-0963",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "ناڥى"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D9%86%D8%A7%DA%A5%D9%89"
+   }
+  ],
+  "verdict": "unsure",
+  "lookalike": true,
+  "reason": "Unclear spelling or rare loanword, cannot verify standard Tunisian usage."
+ },
+ {
+  "id": "cand-0964",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "نبر"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D9%86%D8%A8%D8%B1"
+   }
+  ],
+  "verdict": "tunisian",
+  "lookalike": false,
+  "reason": "Tunisian slang verb meaning to tease, mock, or criticize ironically ('tnebir')."
+ },
+ {
+  "id": "cand-0965",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "نتحر"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D9%86%D8%AA%D8%AD%D8%B1"
+   }
+  ],
+  "verdict": "msa",
+  "lookalike": false,
+  "reason": "Standard Arabic form for 'I commit suicide' (antaḥiru), rarely used as raw dialect without MSA context."
+ },
+ {
+  "id": "cand-0966",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "نجم"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D9%86%D8%AC%D9%85"
+   }
+  ],
+  "verdict": "tunisian",
+  "lookalike": false,
+  "reason": "Tunisian modal verb meaning 'I can' (najjim/njem), shared across the Maghreb with slight phonetic variations."
+ },
+ {
+  "id": "cand-0968",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "نشف"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D9%86%D8%B4%D9%81"
+   }
+  ],
+  "verdict": "tunisian",
+  "lookalike": false,
+  "reason": "Verb meaning 'to dry', used in Tunisian Derja."
+ },
+ {
+  "id": "cand-0969",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "نطر"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D9%86%D8%B7%D8%B1"
+   }
+  ],
+  "verdict": "tunisian",
+  "lookalike": false,
+  "reason": "Tunisian verb meaning to snatch, grab quickly, or extort money."
+ },
+ {
+  "id": "cand-0970",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "نقص"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D9%86%D9%82%D8%B5"
+   }
+  ],
+  "verdict": "tunisian",
+  "lookalike": false,
+  "reason": "Verb meaning 'to decrease' or 'to cut down', common in Tunisian."
+ },
+ {
+  "id": "cand-0975",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "هاكم"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D9%87%D8%A7%D9%83%D9%85"
+   }
+  ],
+  "verdict": "tunisian",
+  "lookalike": false,
+  "reason": "Demonstrative or pronoun form meaning 'here you are' or 'your [plural]'."
+ },
+ {
+  "id": "cand-0977",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "هر"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D9%87%D8%B1"
+   }
+  ],
+  "verdict": "unsure",
+  "lookalike": true,
+  "reason": "Too brief or ambiguous root; 'harr' can mean fleeing in some contexts, but not standard as a standalone Tunisian entry."
+ },
+ {
+  "id": "cand-0978",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "هرى"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D9%87%D8%B1%D9%89"
+   }
+  ],
+  "verdict": "tunisian",
+  "lookalike": false,
+  "reason": "Tunisian verb meaning to overcook or mash/ruin something (harra)."
+ },
+ {
+  "id": "cand-0980",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "هز"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D9%87%D8%B2"
+   }
+  ],
+  "verdict": "tunisian",
+  "lookalike": false,
+  "reason": "Common Maghrebi verb meaning 'to carry' or 'to lift', fully used in Tunisia."
+ },
+ {
+  "id": "cand-0991",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "واتى"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D9%88%D8%A7%D8%AA%D9%89"
+   }
+  ],
+  "verdict": "tunisian",
+  "lookalike": false,
+  "reason": "Tunisian verb meaning to suit, fit, or coincide coincidentally ('wātā')."
+ },
+ {
+  "id": "cand-0998",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "ورا"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D9%88%D8%B1%D8%A7"
+   }
+  ],
+  "verdict": "tunisian",
+  "lookalike": false,
+  "reason": "Preposition meaning 'behind' (w-r-a), common in Tunisian and other dialects."
+ },
+ {
+  "id": "cand-1001",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "وسع بال"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D9%88%D8%B3%D8%B9_%D8%A8%D8%A7%D9%84"
+   }
+  ],
+  "verdict": "tunisian",
+  "lookalike": false,
+  "reason": "Common expression meaning to be patient, shared across Maghreb"
+ },
+ {
+  "id": "cand-1003",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "وفى"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D9%88%D9%81%D9%89"
+   }
+  ],
+  "verdict": "tunisian",
+  "lookalike": false,
+  "reason": "Standard Maghrebi verb meaning to finish or run out"
+ },
+ {
+  "id": "cand-1006",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "وكل"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D9%88%D9%83%D9%84"
+   }
+  ],
+  "verdict": "tunisian",
+  "lookalike": false,
+  "reason": "Causative verb meaning to feed, shared with MSA and other dialects"
+ },
+ {
+  "id": "cand-1007",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "ولى"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D9%88%D9%84%D9%89"
+   }
+  ],
+  "verdict": "tunisian",
+  "lookalike": false,
+  "reason": "Auxiliary verb meaning to become, very common in Tunisian"
+ },
+ {
+  "id": "cand-1016",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "پركى"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D9%BE%D8%B1%D9%83%D9%89"
+   }
+  ],
+  "verdict": "moroccan",
+  "lookalike": true,
+  "reason": "Moroccan term for 'enough' (baraka)"
+ },
+ {
+  "id": "cand-1019",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "ڥرفا"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%DA%A5%D8%B1%D9%81%D8%A7"
+   }
+  ],
+  "verdict": "unsure",
+  "lookalike": false,
+  "reason": "Unclear lexical item"
+ },
+ {
+  "id": "cand-1020",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "ڥرفى"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%DA%A5%D8%B1%D9%81%D9%89"
+   }
+  ],
+  "verdict": "unsure",
+  "lookalike": false,
+  "reason": "Unclear lexical item"
+ },
+ {
+  "id": "cand-1028",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "ڨال"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%DA%A8%D8%A7%D9%84"
+   }
+  ],
+  "verdict": "tunisian",
+  "lookalike": false,
+  "reason": "Verb meaning 'he said' using hard G (Qaf)"
+ },
+ {
+  "id": "cand-1036",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "ڨد"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%DA%A8%D8%AF"
+   }
+  ],
+  "verdict": "tunisian",
+  "lookalike": false,
+  "reason": "Size / as much as (qadd)"
+ },
+ {
+  "id": "cand-1037",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "ڨرس"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%DA%A8%D8%B1%D8%B3"
+   }
+  ],
+  "verdict": "tunisian",
+  "lookalike": false,
+  "reason": "To graft plants or inject/sting"
+ },
+ {
+  "id": "cand-1043",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "ڨرڥ"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%DA%A8%D8%B1%DA%A5"
+   }
+  ],
+  "verdict": "tunisian",
+  "lookalike": false,
+  "reason": "Related to striking (greve) or local dialectal root"
+ }
+]

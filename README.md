@@ -102,7 +102,7 @@ Set `GEMINI_API_KEY` (Google AI Studio **free tier**) to use the live Gemini pro
 
 Tests:
 ```bash
-cd apps/api && python -m pytest -q
+cd apps/api && pip install -r requirements-dev.txt && python -m pytest -q
 cd ../../benchmark && python evaluate.py
 cd ../corpus && python pipeline/clean.py data/seed_examples.jsonl --out /tmp/cleaned.jsonl
 ```

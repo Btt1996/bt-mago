@@ -1,5 +1,12 @@
 # MAGO GPT — Deployment Preparation
 
+> **Superseded for the current hosting proof (2026-12-12):** see
+> `docs/RAILWAY_PROOF.md`. The browser now calls relative `/api/*` on one
+> Next.js origin and the server-only `MAGO_API_INTERNAL_URL` points at
+> FastAPI; `NEXT_PUBLIC_API_URL` no longer exists, SQLite sessions exist, and
+> the API honours `PORT`. The document below is kept as the dated 2026-12-06
+> preparation record and must not be used as current deployment instructions.
+
 **Status: PREPARATION ONLY — nothing in this document has been deployed, and
 nothing here authorises a deployment.** Prepared 2026-12-06 (Mission 4, Phase 6)
 against the code as it exists on the current branch. Every claim about the code

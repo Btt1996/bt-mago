@@ -1,0 +1,887 @@
+[
+ {
+  "id": "cand-0515",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "دپرم"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D8%AF%D9%BE%D8%B1%D9%85"
+   }
+  ],
+  "verdict": "other",
+  "lookalike": true,
+  "reason": "Unrecognized or corrupted form."
+ },
+ {
+  "id": "cand-0518",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "را"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D8%B1%D8%A7"
+   }
+  ],
+  "verdict": "tunisian",
+  "lookalike": false,
+  "reason": "Presentative particle used in Tunisian to point out or introduce a clause."
+ },
+ {
+  "id": "cand-0520",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "راح"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D8%B1%D8%A7%D8%AD"
+   }
+  ],
+  "verdict": "tunisian",
+  "lookalike": false,
+  "reason": "Used in Tunisian meaning to go or to be lost/gone."
+ },
+ {
+  "id": "cand-0521",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "رانى"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D8%B1%D8%A7%D9%86%D9%89"
+   }
+  ],
+  "verdict": "tunisian",
+  "lookalike": false,
+  "reason": "Combination of ra and personal pronouns (e.g., rani = I am)."
+ },
+ {
+  "id": "cand-0523",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "رد"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D8%B1%D8%AF"
+   }
+  ],
+  "verdict": "tunisian",
+  "lookalike": false,
+  "reason": "Means to reply, return, or put back in Tunisian."
+ },
+ {
+  "id": "cand-0524",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "رزن"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D8%B1%D8%B2%D9%86"
+   }
+  ],
+  "verdict": "tunisian",
+  "lookalike": false,
+  "reason": "Tunisian adjective meaning heavy, slow, or sluggish in character."
+ },
+ {
+  "id": "cand-0527",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "رص"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D8%B1%D8%B5"
+   }
+  ],
+  "verdict": "msa",
+  "lookalike": false,
+  "reason": "Standard Arabic root for packing tightly or paving."
+ },
+ {
+  "id": "cand-0531",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "رندف"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D8%B1%D9%86%D8%AF%D9%81"
+   }
+  ],
+  "verdict": "other",
+  "lookalike": false,
+  "reason": "Not a standard Tunisian word."
+ },
+ {
+  "id": "cand-0532",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "رندڥ"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D8%B1%D9%86%D8%AF%DA%A5"
+   }
+  ],
+  "verdict": "other",
+  "lookalike": false,
+  "reason": "Not a standard Tunisian word."
+ },
+ {
+  "id": "cand-0533",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "رهج"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D8%B1%D9%87%D8%AC"
+   }
+  ],
+  "verdict": "tunisian",
+  "lookalike": false,
+  "reason": "Tunisian term meaning poison or toxic substance, also used metaphorically for a toxic person."
+ },
+ {
+  "id": "cand-0535",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "روح"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D8%B1%D9%88%D8%AD"
+   }
+  ],
+  "verdict": "tunisian",
+  "lookalike": false,
+  "reason": "Means soul, or as a verb 'to go home' in Tunisian."
+ },
+ {
+  "id": "cand-0539",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "ريش"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D8%B1%D9%8A%D8%B4"
+   }
+  ],
+  "verdict": "tunisian",
+  "lookalike": false,
+  "reason": "Means feathers, used in Tunisian."
+ },
+ {
+  "id": "cand-0541",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "رينى"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D8%B1%D9%8A%D9%86%D9%89"
+   }
+  ],
+  "verdict": "other",
+  "lookalike": true,
+  "reason": "Unclear or non-standard form."
+ },
+ {
+  "id": "cand-0542",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "ريڥز"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D8%B1%D9%8A%DA%A5%D8%B2"
+   }
+  ],
+  "verdict": "tunisian",
+  "lookalike": false,
+  "reason": "Derived from French 'réviser', meaning to review/study in student slang."
+ },
+ {
+  "id": "cand-0543",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "ريڨل"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D8%B1%D9%8A%DA%A8%D9%84"
+   }
+  ],
+  "verdict": "tunisian",
+  "lookalike": false,
+  "reason": "From French 'régler', meaning to fix, adjust, or sort out in Tunisian."
+ },
+ {
+  "id": "cand-0544",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "ريڨل جو"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D8%B1%D9%8A%DA%A8%D9%84_%D8%AC%D9%88"
+   }
+  ],
+  "verdict": "tunisian",
+  "lookalike": false,
+  "reason": "Tunisian expression meaning 'everything is fine / mood is set'."
+ },
+ {
+  "id": "cand-0546",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "زاد"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D8%B2%D8%A7%D8%AF"
+   }
+  ],
+  "verdict": "tunisian",
+  "lookalike": false,
+  "reason": "Means to increase or 'furthermore/also' in Tunisian."
+ },
+ {
+  "id": "cand-0548",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "زاز"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D8%B2%D8%A7%D8%B2"
+   }
+  ],
+  "verdict": "moroccan",
+  "lookalike": true,
+  "reason": "Moroccan term for mint (Nana' is more common in Tunisia)."
+ },
+ {
+  "id": "cand-0552",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "زراق"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D8%B2%D8%B1%D8%A7%D9%82"
+   }
+  ],
+  "verdict": "tunisian",
+  "lookalike": false,
+  "reason": "Used in Tunisian to mean bruising or turning blue"
+ },
+ {
+  "id": "cand-0553",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "زرب"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D8%B2%D8%B1%D8%A8"
+   }
+  ],
+  "verdict": "tunisian",
+  "lookalike": false,
+  "reason": "Means to hurry or rush in Tunisian (shared)"
+ },
+ {
+  "id": "cand-0554",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "زرق"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D8%B2%D8%B1%D9%82"
+   }
+  ],
+  "verdict": "tunisian",
+  "lookalike": false,
+  "reason": "Means to give an injection or turn blue in Tunisian (shared)"
+ },
+ {
+  "id": "cand-0558",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "زعب"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D8%B2%D8%B9%D8%A8"
+   }
+  ],
+  "verdict": "unsure",
+  "lookalike": true,
+  "reason": "Not a standard Tunisian word"
+ },
+ {
+  "id": "cand-0563",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "زن"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D8%B2%D9%86"
+   }
+  ],
+  "verdict": "msa",
+  "lookalike": false,
+  "reason": "Classical/MSA root meaning to buzz"
+ },
+ {
+  "id": "cand-0565",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "زنزن"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D8%B2%D9%86%D8%B2%D9%86"
+   }
+  ],
+  "verdict": "tunisian",
+  "lookalike": false,
+  "reason": "Means to buzz or ring in the ears in Tunisian"
+ },
+ {
+  "id": "cand-0573",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "ساسى"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D8%B3%D8%A7%D8%B3%D9%89"
+   }
+  ],
+  "verdict": "unsure",
+  "lookalike": true,
+  "reason": "Not a standard Tunisian word"
+ },
+ {
+  "id": "cand-0574",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "سال"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D8%B3%D8%A7%D9%84"
+   }
+  ],
+  "verdict": "tunisian",
+  "lookalike": false,
+  "reason": "Means to flow or leak in Tunisian (shared with MSA)"
+ },
+ {
+  "id": "cand-0575",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "سايس"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D8%B3%D8%A7%D9%8A%D8%B3"
+   }
+  ],
+  "verdict": "tunisian",
+  "lookalike": false,
+  "reason": "Means to take it easy, be careful, or handle gently in Tunisian"
+ },
+ {
+  "id": "cand-0579",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "ستانس"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D8%B3%D8%AA%D8%A7%D9%86%D8%B3"
+   }
+  ],
+  "verdict": "tunisian",
+  "lookalike": false,
+  "reason": "Means to get used to or accustomed to in Tunisian (shared with Algerian)"
+ },
+ {
+  "id": "cand-0580",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "ستاهل"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D8%B3%D8%AA%D8%A7%D9%87%D9%84"
+   }
+  ],
+  "verdict": "tunisian",
+  "lookalike": false,
+  "reason": "Means to deserve in Tunisian (dropped alif from istaheyl)"
+ },
+ {
+  "id": "cand-0581",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "ستبرد"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D8%B3%D8%AA%D8%A8%D8%B1%D8%AF"
+   }
+  ],
+  "verdict": "tunisian",
+  "lookalike": false,
+  "reason": "Means to cool down or refresh oneself in Tunisian"
+ },
+ {
+  "id": "cand-0582",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "ستحق"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D8%B3%D8%AA%D8%AD%D9%82"
+   }
+  ],
+  "verdict": "tunisian",
+  "lookalike": false,
+  "reason": "Means to need or deserve in Tunisian"
+ },
+ {
+  "id": "cand-0583",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "ستراح"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D8%B3%D8%AA%D8%B1%D8%A7%D8%AD"
+   }
+  ],
+  "verdict": "tunisian",
+  "lookalike": false,
+  "reason": "Means to rest in Tunisian"
+ },
+ {
+  "id": "cand-0584",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "ستفاد"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D8%B3%D8%AA%D9%81%D8%A7%D8%AF"
+   }
+  ],
+  "verdict": "tunisian",
+  "lookalike": false,
+  "reason": "Means to benefit from in Tunisian"
+ },
+ {
+  "id": "cand-0585",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "ستفايل"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D8%B3%D8%AA%D9%81%D8%A7%D9%8A%D9%84"
+   }
+  ],
+  "verdict": "unsure",
+  "lookalike": true,
+  "reason": "Not a standard Tunisian word"
+ },
+ {
+  "id": "cand-0586",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "ستكوزى"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D8%B3%D8%AA%D9%83%D9%88%D8%B2%D9%89"
+   }
+  ],
+  "verdict": "unsure",
+  "lookalike": true,
+  "reason": "Not a standard Tunisian word"
+ },
+ {
+  "id": "cand-0587",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "ستنى"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D8%B3%D8%AA%D9%86%D9%89"
+   }
+  ],
+  "verdict": "tunisian",
+  "lookalike": false,
+  "reason": "Means to wait in Tunisian"
+ },
+ {
+  "id": "cand-0588",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "ستهان"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D8%B3%D8%AA%D9%87%D8%A7%D9%86"
+   }
+  ],
+  "verdict": "tunisian",
+  "lookalike": false,
+  "reason": "Means to look down upon or underestimate in Tunisian"
+ },
+ {
+  "id": "cand-0590",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "سربى"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D8%B3%D8%B1%D8%A8%D9%89"
+   }
+  ],
+  "verdict": "tunisian",
+  "lookalike": false,
+  "reason": "Means to serve (drinks/food) in Tunisian cafes"
+ },
+ {
+  "id": "cand-0593",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "سقصى"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D8%B3%D9%82%D8%B5%D9%89"
+   }
+  ],
+  "verdict": "algerian",
+  "lookalike": true,
+  "reason": "Common in Algerian/Moroccan for 'to ask', Tunisians use 'saqsi' or 'sa'al'"
+ },
+ {
+  "id": "cand-0600",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "سمى",
+    "سمي"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D8%B3%D9%85%D9%89"
+   },
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D8%B3%D9%85%D9%8A"
+   }
+  ],
+  "verdict": "tunisian",
+  "lookalike": false,
+  "reason": "Means to name in Tunisian (shared with MSA)"
+ },
+ {
+  "id": "cand-0602",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "سنتر"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D8%B3%D9%86%D8%AA%D8%B1"
+   }
+  ],
+  "verdict": "tunisian",
+  "lookalike": false,
+  "reason": "Used in Tunisian to mean to center or a center, shared across dialects."
+ },
+ {
+  "id": "cand-0603",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "سواد"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D8%B3%D9%88%D8%A7%D8%AF"
+   }
+  ],
+  "verdict": "msa",
+  "lookalike": false,
+  "reason": "Standard Arabic for blackness."
+ },
+ {
+  "id": "cand-0604",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "سوتى"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D8%B3%D9%88%D8%AA%D9%89"
+   }
+  ],
+  "verdict": "other",
+  "lookalike": true,
+  "reason": "Not a standard Tunisian word."
+ },
+ {
+  "id": "cand-0607",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "سيرو"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D8%B3%D9%8A%D8%B1%D9%88"
+   }
+  ],
+  "verdict": "tunisian",
+  "lookalike": false,
+  "reason": "Means syrup, widely used in Tunisian."
+ }
+]

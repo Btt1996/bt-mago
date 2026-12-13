@@ -1,0 +1,484 @@
+{
+  "admitted_derja": 273,
+  "admitted_not_derja": 4,
+  "admitted_total": 277,
+  "dev_fabricated": 22,
+  "dev_genuine": 38,
+  "dev_items_total": 60,
+  "growth": {
+    "admitted": 239,
+    "admitted_derja": 239,
+    "admitted_not_derja": 0,
+    "already_admitted": [
+      {
+        "candidate_id": "cand-0023",
+        "headword": "chwaya",
+        "reason": "duplicate of existing entry att-D-FP-001 (form collision); excluded before verification"
+      },
+      {
+        "candidate_id": "cand-0029",
+        "headword": "3lech",
+        "reason": "duplicate of existing entry att-D-COM-003 (form collision); excluded before verification"
+      },
+      {
+        "candidate_id": "cand-0035",
+        "headword": "dima",
+        "reason": "duplicate of existing entry att-D-SCR-001 (form collision); excluded before verification"
+      },
+      {
+        "candidate_id": "cand-0039",
+        "headword": "chkoun",
+        "reason": "duplicate of existing entry att-D-COM-002 (form collision); excluded before verification"
+      },
+      {
+        "candidate_id": "cand-0052",
+        "headword": "se3a",
+        "reason": "duplicate of existing entry att-D-AMB-003 (form collision); excluded before verification"
+      },
+      {
+        "candidate_id": "cand-0059",
+        "headword": "wa9tech",
+        "reason": "duplicate of existing entry att-D-COM-004 (form collision); excluded before verification"
+      },
+      {
+        "candidate_id": "cand-0082",
+        "headword": "s7i7",
+        "reason": "duplicate of existing entry att-D-AMB-004 (form collision); excluded before verification"
+      },
+      {
+        "candidate_id": "cand-0122",
+        "headword": "a3yéd miled",
+        "reason": "same word as cand-0101 (3id miled); merged into att-G-cand-0101 (evidence folded into the merged entry)"
+      },
+      {
+        "candidate_id": "cand-0135",
+        "headword": "bēhī",
+        "reason": "same word as cand-0015 (behi); merged into att-G-cand-0015 (evidence folded into the merged entry)"
+      },
+      {
+        "candidate_id": "cand-0142",
+        "headword": "dār",
+        "reason": "same word as cand-0072 (dar); merged into att-G-cand-0072 (evidence folded into the merged entry)"
+      },
+      {
+        "candidate_id": "cand-0160",
+        "headword": "jē",
+        "reason": "same word as cand-0069 (ja); merged into att-G-cand-0069 (evidence folded into the merged entry)"
+      },
+      {
+        "candidate_id": "cand-0164",
+        "headword": "kbīr",
+        "reason": "same word as cand-0084 (kbir); merged into att-G-cand-0084 (evidence folded into the merged entry)"
+      },
+      {
+        "candidate_id": "cand-0171",
+        "headword": "lsēn",
+        "reason": "Already admitted as att-D-AMB-002 (headword لسان, forms ['لسان', 'lisan']); the Swadesh Arabic form لسان is the same word and lsēn shares its consonant skeleton (lsn)."
+      },
+      {
+        "candidate_id": "cand-0180",
+        "headword": "mra",
+        "reason": "same word as cand-0034 (marra); merged into att-G-cand-0034 (evidence folded into the merged entry); same normalized form, different lemma"
+      },
+      {
+        "candidate_id": "cand-0189",
+        "headword": "nhār",
+        "reason": "same word as cand-0022 (nhar); merged into att-G-cand-0022 (evidence folded into the merged entry)"
+      },
+      {
+        "candidate_id": "cand-0211",
+        "headword": "rājil",
+        "reason": "same word as cand-0042 (rajel); merged into att-G-cand-0042 (evidence folded into the merged entry)"
+      },
+      {
+        "candidate_id": "cand-0212",
+        "headword": "rās",
+        "reason": "same word as cand-0097 (ras); merged into att-G-cand-0097 (evidence folded into the merged entry)"
+      },
+      {
+        "candidate_id": "cand-0228",
+        "headword": "wēḥid",
+        "reason": "same word as cand-0017 (wa7ed); merged into att-G-cand-0017 (evidence folded into the merged entry)"
+      },
+      {
+        "candidate_id": "cand-0260",
+        "headword": "اسم",
+        "reason": "same word as cand-0151 (ism); merged into att-G-cand-0151 (evidence folded into the merged entry)"
+      },
+      {
+        "candidate_id": "cand-0322",
+        "headword": "برى",
+        "reason": "same word as cand-0095 (barra); merged into att-G-cand-0095 (evidence folded into the merged entry); same normalized form, different lemma"
+      },
+      {
+        "candidate_id": "cand-0334",
+        "headword": "بعد",
+        "reason": "duplicate of existing entry att-D-SCR-004 (form collision); excluded before verification"
+      },
+      {
+        "candidate_id": "cand-0354",
+        "headword": "بيت",
+        "reason": "duplicate of existing entry att-D-COM-008 (form collision); excluded before verification"
+      },
+      {
+        "candidate_id": "cand-0359",
+        "headword": "تاي",
+        "reason": "duplicate of existing entry att-D-MC-001 (form collision); excluded before verification"
+      }
+    ],
+    "attempted": 310,
+    "rejected": [
+      {
+        "candidate_id": "cand-0011",
+        "headword": "ah",
+        "reason": "Meaning discrepancy: Wiktionary's Tunisian section for آه defines it ONLY as archaic/obsolete 'what?', which does not corroborate sa9si's 'ah (surprise, realization); yeah (informal)'; اه has no Tunisian Wiktionary section and derja.fr has no page — only one source for the sa9si meaning."
+      },
+      {
+        "candidate_id": "cand-0045",
+        "headword": "weldi",
+        "reason": "Only one source found for 'my son' (weldi): sa9si's weldi page. The two-source evidence covers ولد/weld 'boy, son' only (sa9si weld page + derja.fr weld page + Peace Corps 'wild' = child/boy) — a different lemma conflated into this record; Wiktionary ولدي/ولد have no Tunisian section and derja.fr has no weldi page. Recommend re-slicing weld as its own candidate."
+      },
+      {
+        "candidate_id": "cand-0065",
+        "headword": "rou7i",
+        "reason": "only one source found (sa9si); no second independent source verifies the 'my soul' sense."
+      },
+      {
+        "candidate_id": "cand-0110",
+        "headword": "a3az",
+        "reason": "second source not independent (fr.wiktionary cites arabetunisien as its reference; the two are not independent); no independent second source found"
+      },
+      {
+        "candidate_id": "cand-0112",
+        "headword": "a3dem",
+        "reason": "second source not independent (fr.wiktionary cites arabetunisien as its reference; the two are not independent); no independent second source found"
+      },
+      {
+        "candidate_id": "cand-0118",
+        "headword": "a3mel doura",
+        "reason": "second source not independent (fr.wiktionary cites arabetunisien as its reference; the two are not independent); no independent second source found"
+      },
+      {
+        "candidate_id": "cand-0119",
+        "headword": "a3mlou",
+        "reason": "second source not independent (fr.wiktionary cites arabetunisien as its reference; the two are not independent); no independent second source found"
+      },
+      {
+        "candidate_id": "cand-0121",
+        "headword": "a3rfou",
+        "reason": "second source not independent (fr.wiktionary cites arabetunisien as its reference; the two are not independent); no independent second source found"
+      },
+      {
+        "candidate_id": "cand-0125",
+        "headword": "a5er el ousbou5",
+        "reason": "second source not independent (fr.wiktionary cites arabetunisien as its reference; the two are not independent); no independent second source found"
+      },
+      {
+        "candidate_id": "cand-0126",
+        "headword": "a5wa",
+        "reason": "second source not independent (fr.wiktionary cites arabetunisien as its reference; the two are not independent); no independent second source found"
+      },
+      {
+        "candidate_id": "cand-0144",
+        "headword": "dġar",
+        "reason": "second source not independent (both sources are wiktionary.org; Swadesh appendix is not independent of the word-entry page); no independent second source found"
+      },
+      {
+        "candidate_id": "cand-0147",
+        "headword": "ga'miz",
+        "reason": "only one source found"
+      },
+      {
+        "candidate_id": "cand-0159",
+        "headword": "jrā",
+        "reason": "meaning disagreement between sources: Swadesh list glosses jrā as 'to flow' while sa9si glosses jra as 'to run'; no single shared meaning is clearly supported by both"
+      },
+      {
+        "candidate_id": "cand-0161",
+        "headword": "ka7louche",
+        "reason": "second source not independent (fr.wiktionary cites arabetunisien as its reference; the two are not independent); no independent second source found"
+      },
+      {
+        "candidate_id": "cand-0168",
+        "headword": "krūma",
+        "reason": "second source not independent (both sources are wiktionary.org; Swadesh appendix is not independent of the word-entry page); no independent second source found"
+      },
+      {
+        "candidate_id": "cand-0169",
+        "headword": "kēn",
+        "reason": "second source not independent (both sources are wiktionary.org; Swadesh appendix is not independent of the word-entry page); no independent second source found"
+      },
+      {
+        "candidate_id": "cand-0177",
+        "headword": "mdawwir",
+        "reason": "only one source found"
+      },
+      {
+        "candidate_id": "cand-0179",
+        "headword": "mmassiḫ",
+        "reason": "meaning disagreement: Swadesh list glosses mmassiḫ (مّسّخ) as 'dirty', but sa9si's massa5 (مسخ, single s) means 'bland, tasteless' — a different form with no shared meaning; only one source supports 'dirty'"
+      },
+      {
+        "candidate_id": "cand-0249",
+        "headword": "آمس",
+        "reason": "second source not independent (both sources are wiktionary.org; second citation is not independent of the first); no independent second source found"
+      },
+      {
+        "candidate_id": "cand-0253",
+        "headword": "أمة غدوة",
+        "reason": "only one source found (en.wiktionary: the day after tomorrow, overmorrow); no second source — sa9si and derja.tn have no page for أمة غدوة, and derja.fr only lists the synonym بعد غدوة (ba3d-ghodwa), not this phrase."
+      },
+      {
+        "candidate_id": "cand-0258",
+        "headword": "أڥريل",
+        "reason": "variant spelling of أفريل (cand-0251, admitted in this batch as att-G-cand-0251): fr.wiktionary defines أڥريل as April, the same word and meaning as en.wiktionary أفريل; no distinct word to admit separately."
+      },
+      {
+        "candidate_id": "cand-0261",
+        "headword": "اعطيني مخك",
+        "reason": "only one source found (en.wiktionary: 'I know, right? you see?'); no second source — sa9si, derja.fr, derja.tn and Glosbe have no entry, and web search returns only social-media usage, not a dictionary definition. Note: the screening gloss ('pay attention / listen carefully') differs from Wiktionary's, but screening is not evidence."
+      },
+      {
+        "candidate_id": "cand-0262",
+        "headword": "الباب الكبير",
+        "reason": "only one source found (en.wiktionary: the intentional and explicit marriage path); no second dictionary source — derja.fr uses the phrase only inside an example sentence for 'next to' (7dha), not as a defined entry, and derja.tn has no page."
+      },
+      {
+        "candidate_id": "cand-0264",
+        "headword": "الزلقة بفلقة",
+        "reason": "only one source found (en.wiktionary: tread lightly, watch your steps, analyse your future move well before executing it); a lyric-translation site gives a different gloss ('falling is a lesson') and the Hugging Face Tunisian-proverbs dataset was not verified to contain this entry with this meaning; no second dictionary source."
+      },
+      {
+        "candidate_id": "cand-0265",
+        "headword": "الساعة",
+        "reason": "sources disagree on meaning: en.wiktionary defines الساعة as the adverb 'first, for now, for the time being, currently', while sa9si se3a and derja.fr se3a attest ساعة/الساعة only as 'hour' — and the hour sense is already admitted as att-D-AMB-003 (ساعة); no second source for the 'for now' sense."
+      },
+      {
+        "candidate_id": "cand-0267",
+        "headword": "العصا في العجلة",
+        "reason": "only one independent source found (en.wiktionary: unnecessary struggle, schadenfreude); mydialects.com and kaikki.org repeat Wiktionary's gloss verbatim and are Wiktionary-derived, not independent evidence."
+      },
+      {
+        "candidate_id": "cand-0269",
+        "headword": "الكليكة",
+        "reason": "only one source found (en.wiktionary: all, the entirety of, the whole, from الكل + -īkə); sa9si, derja.fr, derja.tn and Glosbe have no entry. Note: the screening gloss 'clique/gang' (from French clique) disagrees with Wiktionary's derivation, but screening is not evidence."
+      },
+      {
+        "candidate_id": "cand-0285",
+        "headword": "انتيريس",
+        "reason": "second source not independent (both sources are wiktionary.org; second citation is not independent of the first); no independent second source found"
+      },
+      {
+        "candidate_id": "cand-0288",
+        "headword": "ايترة",
+        "reason": "alternative spelling of ايترا (cand-0287, admitted in this batch as att-G-cand-0287): en.wiktionary defines ايترة only as an alternative form of ايترا; no distinct word to admit separately."
+      },
+      {
+        "candidate_id": "cand-0294",
+        "headword": "باز",
+        "reason": "meaning conflict between sources: en.wiktionary's باز = 'for sure, definitely' (from French base), while derja.tn's باز = 'buzz, viral hype' (from English buzz) — a different word sharing the spelling; no second source found for the 'for sure' sense (sa9si and derja.fr have no entry)."
+      },
+      {
+        "candidate_id": "cand-0296",
+        "headword": "باع وروح",
+        "reason": "only one source found (en.wiktionary: it's over, game over); no second dictionary source — sa9si and derja.tn have no entry, and web search returns only Facebook usage of the phrase, not a dictionary definition."
+      },
+      {
+        "candidate_id": "cand-0299",
+        "headword": "بالسياسة",
+        "reason": "only one source found (en.wiktionary Tunisian: gently, with taking time); sa9si lists بالسياسة only in its Algerian dictionary (bessyassa, tactfully, gently), not Tunisian; derja.fr and derja.tn have no entry."
+      },
+      {
+        "candidate_id": "cand-0309",
+        "headword": "بح",
+        "reason": "second source not independent (both sources are wiktionary.org; second citation is not independent of the first); no independent second source found"
+      },
+      {
+        "candidate_id": "cand-0323",
+        "headword": "بريمة",
+        "reason": "Meaning disagreement: Wiktionary (Tunisian) defines بريمة as 'clever, characterized with excellent survival skills or soft skills' and as a noun 'wilderness, wild, open lands, wasteland', while derja.tn defines it as 'small cooking pot'. No shared meaning."
+      },
+      {
+        "candidate_id": "cand-0325",
+        "headword": "بزنس",
+        "reason": "Only one source found: Wiktionary (Tunisian) defines بزنس as 'to catcall, to verbally assault'; the nearest sa9si page 'bazness' is a different word, بزناس ('drug dealer; shady trafficker, hustler'), and no other listed second source has an entry for بزنس."
+      },
+      {
+        "candidate_id": "cand-0326",
+        "headword": "بش",
+        "reason": "Meaning disagreement: Wiktionary (Tunisian) defines بش only as a cat-call interjection ('used to call or lure in a cat: pspsps'), while sa9si defines بش (as a spelling variant of باش/bech) as the purpose/future particle ('in order to, so as to; will, going to'). No shared meaning, so neither sense has two sources."
+      },
+      {
+        "candidate_id": "cand-0327",
+        "headword": "بشم",
+        "reason": "second source not independent (both sources are wiktionary.org; second citation is not independent of the first); no independent second source found"
+      },
+      {
+        "candidate_id": "cand-0328",
+        "headword": "بطبيعة",
+        "reason": "Meaning disagreement: Wiktionary (Tunisian) defines بطبيعة as 'already', while the MSA phrase بالطبيعة means 'naturally, of course' (Peace Corps NATURALLY entry, transliteration biTTbi:3a); no second source supports the Tunisian 'already' sense."
+      },
+      {
+        "candidate_id": "cand-0331",
+        "headword": "بطية",
+        "reason": "Only one source found: Wiktionary (Tunisian) defines بطية as 'barrel'; derja.tn 'bottiyya' is a different sense ('chubby girl'), and no other listed second source has an entry for بطية (the Peace Corps BARREL entry is illegible OCR)."
+      },
+      {
+        "candidate_id": "cand-0332",
+        "headword": "بعبص",
+        "reason": "Only one source found: Wiktionary (Tunisian) defines بعبص as vulgar 'to finger someone's butt'; no listed second source (sa9si, derja.fr, derja.tn, Peace Corps, fr/ar.wiktionary) has an entry for it."
+      },
+      {
+        "candidate_id": "cand-0346",
+        "headword": "بنان",
+        "reason": "Meaning disagreement: Wiktionary (Tunisian) defines بنان as the verb 'to become tastier', while derja.tn defines بانان as the noun 'bananas' and MSA بنان is 'fingertips'; no second source supports the Tunisian verb sense."
+      },
+      {
+        "candidate_id": "cand-0348",
+        "headword": "بنڨردان",
+        "reason": "Only one source found: fr.wiktionary (Tunisian Arabic) lists بنڨردان as a Tunisian locality ('Ben Guerdane, Ben Gardane'); en.wiktionary has no page for it, and no listed second source (sa9si, derja.fr, derja.tn, Peace Corps, ar.wiktionary) has an entry for it."
+      },
+      {
+        "candidate_id": "cand-0349",
+        "headword": "بو زمزم",
+        "reason": "Only one source found: Wiktionary (Tunisian) defines بو زمزم as 'wasp, hornet'; derja.tn 'zamzem' is زمزم ('Zamzam water'), a different word, and the Peace Corps WASP entry gives a different Tunisian word (فرزازو). No other listed second source has بو زمزم."
+      },
+      {
+        "candidate_id": "cand-0350",
+        "headword": "بوزڨام",
+        "reason": "Only one source found: fr.wiktionary (Tunisian Arabic) lists بوزڨام as a Tunisian locality ('Bouzguem'); en.wiktionary has no page for it, and no listed second source (sa9si, derja.fr, derja.tn, Peace Corps, ar.wiktionary) has an entry for it."
+      },
+      {
+        "candidate_id": "cand-0351",
+        "headword": "بوعرڨوب",
+        "reason": "Only one source found: fr.wiktionary (Tunisian Arabic) lists بوعرڨوب as a Tunisian locality ('Bou Argoub'); en.wiktionary has no page for it, and no listed second source (sa9si, derja.fr, derja.tn, Peace Corps, ar.wiktionary) has an entry for it."
+      },
+      {
+        "candidate_id": "cand-0356",
+        "headword": "بڨلب ورب",
+        "reason": "Only one source found: Wiktionary (Tunisian) defines بڨلب ورب as 'perseverantly, body and soul, through and through, wholeheartedly'; no listed second source (sa9si, derja.fr, derja.tn, Peace Corps, fr/ar.wiktionary) has an entry for it."
+      },
+      {
+        "candidate_id": "cand-0363",
+        "headword": "تبهنس",
+        "reason": "Meaning disagreement: Wiktionary (Tunisian) defines تبهنس as 'to play slick', while derja.tn defines it as 'to play the fool' (Tunisian definition: 'he acts as if he does not understand, or acts silly'). No shared meaning."
+      },
+      {
+        "candidate_id": "cand-0365",
+        "headword": "تجبد",
+        "reason": "Meaning disagreement: Wiktionary (Tunisian) defines تجبد as the passive of جبد ('to move, to clear the way' in the vulgar sense), while sa9si defines تجبد as active 'pull, take out; withdraw money'. No shared meaning."
+      }
+    ],
+    "source_file": "lexicon_growth.jsonl",
+    "source_file_sha256": "54cded027b64b7dc55ee0b2845bbad58decb0a1357154a2d117ae222901d2d83"
+  },
+  "key_collisions": [],
+  "knowledge_base_audit": {
+    "admitted_from_kb": 0,
+    "authored_example": 261,
+    "needs_review": 0,
+    "needs_review_held_out": 17,
+    "no_verification_status": 24,
+    "total": 625,
+    "verified": 340
+  },
+  "notes": [
+    "Every admitted entry carries >= 2 cited sources.",
+    "Authored-example KB records excluded: 261.",
+    "Needs-review KB records excluded (held out of the merge): 17.",
+    "Records without verification_status excluded: 24.",
+    "Verified KB records contribute 0 Derja entries: prose records with a source label, not per-entry retrievable citations; growing the lexicon from them needs per-entry citations first (decision for Ahmed, not silent ingestion).",
+    "Growth entries: screened-Tunisian candidates admitted only with >= 2 independent cited external sources, verified by reading; Gemini screening was a priority filter only."
+  ],
+  "skipped": [
+    {
+      "id": "D-FAB-001",
+      "reason": "fabricated: no sources"
+    },
+    {
+      "id": "D-FAB-002",
+      "reason": "fabricated: no sources"
+    },
+    {
+      "id": "D-FAB-003",
+      "reason": "fabricated: no sources"
+    },
+    {
+      "id": "D-FAB-004",
+      "reason": "fabricated: no sources"
+    },
+    {
+      "id": "D-FAB-005",
+      "reason": "fabricated: no sources"
+    },
+    {
+      "id": "D-FAB-006",
+      "reason": "fabricated: no sources"
+    },
+    {
+      "id": "D-FAB-007",
+      "reason": "fabricated: no sources"
+    },
+    {
+      "id": "D-FAB-008",
+      "reason": "fabricated: no sources"
+    },
+    {
+      "id": "D-FAB-009",
+      "reason": "fabricated: no sources"
+    },
+    {
+      "id": "D-FAB-010",
+      "reason": "fabricated: no sources"
+    },
+    {
+      "id": "D-FAB-011",
+      "reason": "fabricated: no sources"
+    },
+    {
+      "id": "D-FAB-012",
+      "reason": "fabricated: no sources"
+    },
+    {
+      "id": "D-FAB-013",
+      "reason": "fabricated: no sources"
+    },
+    {
+      "id": "D-FAB-014",
+      "reason": "fabricated: no sources"
+    },
+    {
+      "id": "D-FAB-015",
+      "reason": "fabricated: no sources"
+    },
+    {
+      "id": "D-FAB-016",
+      "reason": "fabricated: no sources"
+    },
+    {
+      "id": "D-IDI-001",
+      "reason": "fabricated: no sources"
+    },
+    {
+      "id": "D-IDI-002",
+      "reason": "fabricated: no sources"
+    },
+    {
+      "id": "D-IDI-003",
+      "reason": "fabricated: no sources"
+    },
+    {
+      "id": "D-IDI-004",
+      "reason": "fabricated: no sources"
+    },
+    {
+      "id": "D-IDI-005",
+      "reason": "fabricated: no sources"
+    },
+    {
+      "id": "D-IDI-006",
+      "reason": "fabricated: no sources"
+    }
+  ],
+  "version": 1
+}

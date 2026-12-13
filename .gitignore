@@ -21,3 +21,15 @@ dist/
 data/raw/
 # logs
 *.log
+
+# AUD-007 runtime database
+apps/api/data/
+*.sqlite3
+*.sqlite3-wal
+*.sqlite3-shm
+
+# TypeScript incremental build info
+*.tsbuildinfo
+
+# Raw third-party collection inputs: local only, see DATA_NOTICE.md
+corpus/collection/raw/

@@ -1,25 +1,30 @@
-# NOTE: Docker is NOT available in the build sandbox, so this file is
-# provided for deployment and was NOT executed/verified locally.
+# One-origin proof, same shape as Railway: only the web port is published.
+# The browser calls relative /api/* on http://localhost:3000 and the Next.js
+# server proxies to the API over the compose network. The API has no host
+# port at all, so a passing smoke cannot be secretly using a second origin.
 services:
-  db:
-    image: pgvector/pgvector:pg16
-    environment:
-      POSTGRES_DB: mago
-      POSTGRES_USER: mago
-      POSTGRES_PASSWORD: mago_dev_only_change_me
-    ports: ["5432:5432"]
-    volumes: ["mago_db:/var/lib/postgresql/data"]
   api:
-    build: ./apps/api
+    build:
+      context: .
+      dockerfile: apps/api/Dockerfile
     environment:
-      DATABASE_URL: postgresql://mago:mago_dev_only_change_me@db:5432/mago
-    ports: ["8000:8000"]
-    depends_on: [db]
+      PORT: "8000"
+      MAGO_DB_PATH: /app/data/mago.sqlite3
+      MAGO_CORS_ORIGINS: http://localhost:3000,http://127.0.0.1:3000
+    expose: ["8000"]
+    volumes: ["mago_api_data:/app/data"]
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/readyz', timeout=3)"]
+      interval: 5s
+      timeout: 4s
+      retries: 12
   web:
     build: ./apps/web
     environment:
-      NEXT_PUBLIC_API_URL: http://localhost:8000
+      MAGO_API_INTERNAL_URL: http://api:8000
     ports: ["3000:3000"]
-    depends_on: [api]
+    depends_on:
+      api:
+        condition: service_healthy
 volumes:
-  mago_db:
+  mago_api_data:

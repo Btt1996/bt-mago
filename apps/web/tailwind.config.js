@@ -1,2 +1,13 @@
 /** @type {import('tailwindcss').Config} */
-module.exports = { content: ['./app/**/*.{ts,tsx}'], theme: { extend: { colors: { ink:'#0d0a14', panel:'#171126', tyrian:'#6d28a8', gold:'#c9a227' } } }, plugins: [] };
+module.exports = {
+  content: ['./app/**/*.{ts,tsx}'],
+  theme: { extend: {
+    colors: {
+      mago: {
+        obsidian: 'var(--obsidian)', tyrian: 'var(--tyrian)', burgundy: 'var(--burgundy)',
+        gold: 'var(--gold)', mediterranean: 'var(--mediterranean)', ivory: 'var(--text)',
+      },
+    },
+  } },
+  plugins: [],
+};

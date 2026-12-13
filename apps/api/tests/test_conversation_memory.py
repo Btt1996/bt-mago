@@ -22,8 +22,11 @@ from app.main import app
 from app.providers.demo import DemoProvider
 
 
+from conftest import authenticate
+
+
 def _client(ip: str) -> TestClient:
-    return TestClient(app, client=(ip, 50000), raise_server_exceptions=False)
+    return authenticate(TestClient(app, client=(ip, 50000), raise_server_exceptions=False))
 
 
 class _Recorder:
@@ -100,7 +103,7 @@ def test_unknown_conversation_id_is_404_and_not_created():
     with c.stream("POST", "/api/chat/stream",
                   json={"message": "hello", "conversation_id": "no-such-conv"}) as rs:
         assert rs.status_code == 404
-    assert "no-such-conv" not in M.conversations  # no silent creation
+    assert "no-such-conv" not in [x["id"] for x in c.get("/api/conversations").json()]
 
 
 def test_chat_without_id_creates_conversation():

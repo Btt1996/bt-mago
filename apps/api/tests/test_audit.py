@@ -11,7 +11,8 @@ import app.main as M
 from app.main import app
 from app.providers.gemini import GeminiProvider
 
-c = TestClient(app, raise_server_exceptions=False)
+from conftest import authenticate
+c = authenticate(TestClient(app, raise_server_exceptions=False))
 
 
 # --- MAGO-AUD-002: input validation -------------------------------------------
@@ -73,36 +74,36 @@ def test_provider_failure_is_sanitised_502_and_history_clean():
     old = _swap(_Boom())
     # AUD-005 fix changed the contract: an explicit conversation_id must exist
     # (unknown id -> 404), so seed it here. Assertions below are unchanged.
-    M.conversations["audit-502"] = []
+    cid = c.post("/api/conversations", json={"title": "audit-502"}).json()["id"]
     try:
-        r = c.post("/api/chat", json={"message": "hello", "conversation_id": "audit-502"})
+        r = c.post("/api/chat", json={"message": "hello", "conversation_id": cid})
         assert r.status_code == 502
         assert "internal-detail-must-not-leak" not in r.text
-        assert M.conversations["audit-502"] == []  # no orphan user message
+        assert c.get(f"/api/conversations/{cid}").json()["messages"] == []
     finally:
         _swap(old)
 
 
 def test_provider_429_maps_to_429():
     old = _swap(_RateLimited())
-    M.conversations["audit-429"] = []  # seed: explicit ids must exist (AUD-005 fix)
+    cid = c.post("/api/conversations", json={"title": "audit-429"}).json()["id"]
     try:
-        r = c.post("/api/chat", json={"message": "hello", "conversation_id": "audit-429"})
+        r = c.post("/api/chat", json={"message": "hello", "conversation_id": cid})
         assert r.status_code == 429
-        assert M.conversations["audit-429"] == []
+        assert c.get(f"/api/conversations/{cid}").json()["messages"] == []
     finally:
         _swap(old)
 
 
 def test_stream_failure_emits_error_frame_and_stores_nothing():
     old = _swap(_Boom())
-    M.conversations["audit-stream"] = []  # seed: explicit ids must exist (AUD-005 fix)
+    cid = c.post("/api/conversations", json={"title": "audit-stream"}).json()["id"]
     try:
         with c.stream("POST", "/api/chat/stream",
-                      json={"message": "hi", "conversation_id": "audit-stream"}) as r:
+                      json={"message": "hi", "conversation_id": cid}) as r:
             body = "".join(r.iter_text())
         assert '"error"' in body and '"done": true' not in body
-        stored = M.conversations["audit-stream"]
+        stored = c.get(f"/api/conversations/{cid}").json()["messages"]
         assert all(m["role"] != "assistant" for m in stored)  # partial reply not stored
     finally:
         _swap(old)
@@ -125,11 +126,16 @@ def test_provider_receives_windowed_history():
             yield "ok"
     old = _swap(_Recorder())
     try:
-        cid = "audit-window"
-        M.conversations[cid] = [{"role": "user", "content": f"m{i}"} for i in range(30)]
+        cid = c.post("/api/conversations", json={"title": "audit-window"}).json()["id"]
+        # Seed through the store using the conversation's real owner.
+        with M.store._connect() as conn:
+            owner = conn.execute(
+                "SELECT session_id FROM conversations WHERE id=?", (cid,)).fetchone()[0]
+        for i in range(30):
+            M.store.append_message(owner, cid, "user", f"m{i}")
         r = c.post("/api/chat", json={"message": "new", "conversation_id": cid})
         assert r.status_code == 200
         assert seen["n"] == 20  # window cap, not 31
-        assert len(M.conversations[cid]) == 32  # stored history kept whole
+        assert len(c.get(f"/api/conversations/{cid}").json()["messages"]) == 32  # stored history kept whole
     finally:
         _swap(old)

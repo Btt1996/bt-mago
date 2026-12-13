@@ -1,0 +1,862 @@
+[
+ {
+  "id": "cand-0742",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "فز"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D9%81%D8%B2"
+   }
+  ],
+  "verdict": "tunisian",
+  "lookalike": false,
+  "reason": "Maghrebi/MSA word meaning to jump up quickly."
+ },
+ {
+  "id": "cand-0743",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "فضل"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D9%81%D8%B6%D9%84"
+   }
+  ],
+  "verdict": "msa",
+  "lookalike": false,
+  "reason": "Standard Arabic for favor or remaining portion."
+ },
+ {
+  "id": "cand-0744",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "فطن"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D9%81%D8%B7%D9%86"
+   }
+  ],
+  "verdict": "tunisian",
+  "lookalike": false,
+  "reason": "Shared Maghrebi word meaning to realize or notice."
+ },
+ {
+  "id": "cand-0745",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "فك"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D9%81%D9%83"
+   }
+  ],
+  "verdict": "tunisian",
+  "lookalike": false,
+  "reason": "Maghrebi verb meaning to snatch or grab away."
+ },
+ {
+  "id": "cand-0746",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "فكتر"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D9%81%D9%83%D8%AA%D8%B1"
+   }
+  ],
+  "verdict": "unsure",
+  "lookalike": false,
+  "reason": "Not recognized as a standard Tunisian derja word."
+ },
+ {
+  "id": "cand-0747",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "فكر"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D9%81%D9%83%D8%B1"
+   }
+  ],
+  "verdict": "msa",
+  "lookalike": false,
+  "reason": "Standard Arabic for to think; Tunisian uses 'memmaret' or 'mak5am' / 'fakker'."
+ },
+ {
+  "id": "cand-0750",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "فلطى"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D9%81%D9%84%D8%B7%D9%89"
+   }
+  ],
+  "verdict": "msa",
+  "lookalike": false,
+  "reason": "Classical Arabic for making a mistake (ghalata)."
+ },
+ {
+  "id": "cand-0751",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "فلم"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D9%81%D9%84%D9%85"
+   }
+  ],
+  "verdict": "msa",
+  "lookalike": false,
+  "reason": "Standard Arabic word for film/movie."
+ },
+ {
+  "id": "cand-0753",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "فلى"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D9%81%D9%84%D9%89"
+   }
+  ],
+  "verdict": "msa",
+  "lookalike": false,
+  "reason": "Classical Arabic verb meaning to delouse."
+ },
+ {
+  "id": "cand-0776",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "قبل"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D9%82%D8%A8%D9%84"
+   }
+  ],
+  "verdict": "tunisian",
+  "lookalike": false,
+  "reason": "Shared Arabic word meaning before."
+ },
+ {
+  "id": "cand-0781",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "قراص"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D9%82%D8%B1%D8%A7%D8%B5"
+   }
+  ],
+  "verdict": "tunisian",
+  "lookalike": false,
+  "reason": "Tunisian term related to pinching or a pinching insect/person."
+ },
+ {
+  "id": "cand-0783",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "قرق"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D9%82%D8%B1%D9%82"
+   }
+  ],
+  "verdict": "tunisian",
+  "lookalike": false,
+  "reason": "Tunisian traditional fishing method/weir (Gargour/Garg)."
+ },
+ {
+  "id": "cand-0788",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "قشتل"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D9%82%D8%B4%D8%AA%D9%84"
+   }
+  ],
+  "verdict": "tunisian",
+  "lookalike": false,
+  "reason": "Tunisian slang meaning to search thoroughly or rummage."
+ },
+ {
+  "id": "cand-0789",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "قص"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D9%82%D8%B5"
+   }
+  ],
+  "verdict": "tunisian",
+  "lookalike": false,
+  "reason": "Shared Maghrebi verb meaning to cut."
+ },
+ {
+  "id": "cand-0790",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "قصر الوقت"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D9%82%D8%B5%D8%B1_%D8%A7%D9%84%D9%88%D9%82%D8%AA"
+   }
+  ],
+  "verdict": "tunisian",
+  "lookalike": false,
+  "reason": "Tunisian expression meaning to pass the time."
+ },
+ {
+  "id": "cand-0792",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "قطع"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D9%82%D8%B7%D8%B9"
+   }
+  ],
+  "verdict": "tunisian",
+  "lookalike": false,
+  "reason": "Shared Maghrebi verb meaning to cut or to leave/depart quickly."
+ },
+ {
+  "id": "cand-0793",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "قطع وريش"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D9%82%D8%B7%D8%B9_%D9%88%D8%B1%D9%8A%D8%B4"
+   }
+  ],
+  "verdict": "tunisian",
+  "lookalike": false,
+  "reason": "Tunisian idiom meaning to gossip and backbite."
+ },
+ {
+  "id": "cand-0796",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "قعد"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D9%82%D8%B9%D8%AF"
+   }
+  ],
+  "verdict": "tunisian",
+  "lookalike": false,
+  "reason": "Shared Maghrebi verb meaning to sit or stay."
+ },
+ {
+  "id": "cand-0798",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "قلقل"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D9%82%D9%84%D9%82%D9%84"
+   }
+  ],
+  "verdict": "tunisian",
+  "lookalike": false,
+  "reason": "Tunisian verb meaning to disturb or annoy."
+ },
+ {
+  "id": "cand-0801",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "قنع"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D9%82%D9%86%D8%B9"
+   }
+  ],
+  "verdict": "tunisian",
+  "lookalike": false,
+  "reason": "Shared across Maghrebi dialects meaning to be convinced or satisfied."
+ },
+ {
+  "id": "cand-0802",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "قود"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D9%82%D9%88%D8%AF"
+   }
+  ],
+  "verdict": "tunisian",
+  "lookalike": false,
+  "reason": "Used in Tunisian Derja to mean to incite or instigate, also shared."
+ },
+ {
+  "id": "cand-0803",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "قورن"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D9%82%D9%88%D8%B1%D9%86"
+   }
+  ],
+  "verdict": "tunisian",
+  "lookalike": false,
+  "reason": "Used in Tunisian Derja meaning to compare."
+ },
+ {
+  "id": "cand-0820",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "كثر"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D9%83%D8%AB%D8%B1"
+   }
+  ],
+  "verdict": "tunisian",
+  "lookalike": false,
+  "reason": "Shared Maghrebi and MSA verb meaning to increase or overdo."
+ },
+ {
+  "id": "cand-0821",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "كح"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D9%83%D8%AD"
+   }
+  ],
+  "verdict": "tunisian",
+  "lookalike": false,
+  "reason": "Tunisian verb meaning to cough."
+ },
+ {
+  "id": "cand-0822",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "كحال"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D9%83%D8%AD%D8%A7%D9%84"
+   }
+  ],
+  "verdict": "tunisian",
+  "lookalike": false,
+  "reason": "Tunisian term related to blackness or applying kohl."
+ },
+ {
+  "id": "cand-0827",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "كركر"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D9%83%D8%B1%D9%83%D8%B1"
+   }
+  ],
+  "verdict": "tunisian",
+  "lookalike": false,
+  "reason": "Tunisian verb meaning to drag along or laugh intensely (karkar)."
+ },
+ {
+  "id": "cand-0835",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "كسوحية"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D9%83%D8%B3%D9%88%D8%AD%D9%8A%D8%A9"
+   }
+  ],
+  "verdict": "tunisian",
+  "lookalike": false,
+  "reason": "Tunisian noun meaning stubbornness or hardness."
+ },
+ {
+  "id": "cand-0836",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "كعبر"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D9%83%D8%B9%D8%A8%D8%B1"
+   }
+  ],
+  "verdict": "tunisian",
+  "lookalike": false,
+  "reason": "Tunisian verb meaning to roll into balls or scheme/plot."
+ },
+ {
+  "id": "cand-0837",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "كعرر"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D9%83%D8%B9%D8%B1%D8%B1"
+   }
+  ],
+  "verdict": "tunisian",
+  "lookalike": false,
+  "reason": "Tunisian expression meaning to repeat mindlessly."
+ },
+ {
+  "id": "cand-0839",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "كلا"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D9%83%D9%84%D8%A7"
+   }
+  ],
+  "verdict": "tunisian",
+  "lookalike": false,
+  "reason": "Tunisian past-tense verb meaning he ate (also shared with other dialects)."
+ },
+ {
+  "id": "cand-0843",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "كمل"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D9%83%D9%85%D9%84"
+   }
+  ],
+  "verdict": "tunisian",
+  "lookalike": false,
+  "reason": "Shared Maghrebi and general Arabic verb meaning to finish or complete."
+ },
+ {
+  "id": "cand-0847",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "كور"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D9%83%D9%88%D8%B1"
+   }
+  ],
+  "verdict": "tunisian",
+  "lookalike": false,
+  "reason": "Tunisian verb meaning to play football or run around."
+ },
+ {
+  "id": "cand-0850",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "كورن"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D9%83%D9%88%D8%B1%D9%86"
+   }
+  ],
+  "verdict": "tunisian",
+  "lookalike": false,
+  "reason": "Used in Tunisian slang or sports contexts (from French/English 'corner')."
+ },
+ {
+  "id": "cand-0852",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "كونسا"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D9%83%D9%88%D9%86%D8%B3%D8%A7"
+   }
+  ],
+  "verdict": "unsure",
+  "lookalike": true,
+  "reason": "Ambiguous term, insufficient specific context in Tunisian."
+ },
+ {
+  "id": "cand-0853",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "كونكتى"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D9%83%D9%88%D9%86%D9%83%D8%AA%D9%89"
+   }
+  ],
+  "verdict": "tunisian",
+  "lookalike": false,
+  "reason": "Borrowed from French 'connecter', widely used in Tunisian tech slang."
+ },
+ {
+  "id": "cand-0861",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "كيكس"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D9%83%D9%8A%D9%83%D8%B3"
+   }
+  ],
+  "verdict": "tunisian",
+  "lookalike": false,
+  "reason": "Slang for cakes or muffins, used in modern Tunisian."
+ },
+ {
+  "id": "cand-0867",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "لاجى"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D9%84%D8%A7%D8%AC%D9%89"
+   }
+  ],
+  "verdict": "unsure",
+  "lookalike": true,
+  "reason": "Uncommon or ambiguous form in Tunisian context."
+ },
+ {
+  "id": "cand-0870",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "لاڨى"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D9%84%D8%A7%DA%A8%D9%89"
+   }
+  ],
+  "verdict": "tunisian",
+  "lookalike": false,
+  "reason": "Derived from French 'l'agacer' or similar, used in specific slang, but verify usage."
+ },
+ {
+  "id": "cand-0874",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "لز"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D9%84%D8%B2"
+   }
+  ],
+  "verdict": "tunisian",
+  "lookalike": false,
+  "reason": "Verb meaning to push in Tunisian."
+ },
+ {
+  "id": "cand-0875",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "لزم"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D9%84%D8%B2%D9%85"
+   }
+  ],
+  "verdict": "tunisian",
+  "lookalike": false,
+  "reason": "Verb meaning 'must' or 'is necessary' in Tunisian."
+ },
+ {
+  "id": "cand-0879",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "لقى"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D9%84%D9%82%D9%89"
+   }
+  ],
+  "verdict": "tunisian",
+  "lookalike": false,
+  "reason": "Verb meaning 'to find' in Tunisian."
+ },
+ {
+  "id": "cand-0880",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "لك"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D9%84%D9%83"
+   }
+  ],
+  "verdict": "msa",
+  "lookalike": true,
+  "reason": "Standard Arabic pronoun suffix 'to you', not typical standalone Derja."
+ },
+ {
+  "id": "cand-0884",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "لنسى"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D9%84%D9%86%D8%B3%D9%89"
+   }
+  ],
+  "verdict": "unsure",
+  "lookalike": true,
+  "reason": "Ambiguous form, likely a misspelling or non-standard blend."
+ }
+]

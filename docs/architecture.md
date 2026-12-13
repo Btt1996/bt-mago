@@ -13,7 +13,7 @@ training/  train_lora.py (PEFT) consumes corpus JSONL + configs/lora_config.yaml
 
 ## Principles
 - **Provider modularity:** no provider-specific code outside `apps/api/app/providers/`. Selection is by env vars only (`GEMINI_API_KEY` first, then `HUGGINGFACE_API_TOKEN`, then `OPENAI_API_KEY`), falling back to demo.
-- **No DB required:** conversations are in-memory by default. A Postgres path is planned (docker-compose ships pgvector) but the API does **not** read `DATABASE_URL` yet — the variable is currently ignored (audit MAGO-AUD-014).
+- **AUD-007 local store:** anonymous HttpOnly-cookie sessions, owned conversations and quotas in single-instance SQLite (`MAGO_DB_PATH`); see `docs/AUD007_REPORT.md`. Multi-instance production still needs shared storage.
 - **Secrets:** env only, `.env` git-ignored, `.env.example` carries no real values.
 - **Streaming:** `/api/chat/stream` emits SSE `data: {token}` frames then a `done` frame.
 - **Future:** expansion points (API product, voice STT/TTS, RAG with pgvector, agents) are interfaces, not built yet — deliberately.

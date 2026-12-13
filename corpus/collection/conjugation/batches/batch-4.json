@@ -1,0 +1,862 @@
+[
+ {
+  "id": "cand-0608",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "شاح"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D8%B4%D8%A7%D8%AD"
+   }
+  ],
+  "verdict": "tunisian",
+  "lookalike": false,
+  "reason": "Means to fade or dry up in Tunisian."
+ },
+ {
+  "id": "cand-0609",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "شاخ"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D8%B4%D8%A7%D8%AE"
+   }
+  ],
+  "verdict": "tunisian",
+  "lookalike": false,
+  "reason": "Means to have a great time or enjoy oneself immensely in Tunisian."
+ },
+ {
+  "id": "cand-0610",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "شاف"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D8%B4%D8%A7%D9%81"
+   }
+  ],
+  "verdict": "tunisian",
+  "lookalike": false,
+  "reason": "Means to see, shared across North African and Middle Eastern dialects."
+ },
+ {
+  "id": "cand-0611",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "شال"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D8%B4%D8%A7%D9%84"
+   }
+  ],
+  "verdict": "msa",
+  "lookalike": false,
+  "reason": "Means shawl or to carry, common in MSA and dialects."
+ },
+ {
+  "id": "cand-0613",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "شبع"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D8%B4%D8%A8%D8%B9"
+   }
+  ],
+  "verdict": "tunisian",
+  "lookalike": false,
+  "reason": "Means to be full/satiated, shared with MSA and other dialects."
+ },
+ {
+  "id": "cand-0614",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "شبه"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D8%B4%D8%A8%D9%87"
+   }
+  ],
+  "verdict": "msa",
+  "lookalike": false,
+  "reason": "Means resemblance, standard Arabic."
+ },
+ {
+  "id": "cand-0616",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "شتهى"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D8%B4%D8%AA%D9%87%D9%89"
+   }
+  ],
+  "verdict": "tunisian",
+  "lookalike": false,
+  "reason": "Means to crave or desire food, shared with other dialects."
+ },
+ {
+  "id": "cand-0621",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "شرجى"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D8%B4%D8%B1%D8%AC%D9%89"
+   }
+  ],
+  "verdict": "other",
+  "lookalike": true,
+  "reason": "Not standard Tunisian."
+ },
+ {
+  "id": "cand-0624",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "شرى"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D8%B4%D8%B1%D9%89"
+   }
+  ],
+  "verdict": "tunisian",
+  "lookalike": false,
+  "reason": "Means to buy, shared across dialects."
+ },
+ {
+  "id": "cand-0633",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "شلق"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D8%B4%D9%84%D9%82"
+   }
+  ],
+  "verdict": "tunisian",
+  "lookalike": false,
+  "reason": "Means to expose or reveal secrets in Tunisian."
+ },
+ {
+  "id": "cand-0634",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "شلل"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D8%B4%D9%84%D9%84"
+   }
+  ],
+  "verdict": "msa",
+  "lookalike": false,
+  "reason": "Standard Arabic for paralysis."
+ },
+ {
+  "id": "cand-0647",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "شو"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D8%B4%D9%88"
+   }
+  ],
+  "verdict": "other",
+  "lookalike": true,
+  "reason": "Levantine interrogative for 'what', not Tunisian."
+ },
+ {
+  "id": "cand-0653",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "شيح"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D8%B4%D9%8A%D8%AD"
+   }
+  ],
+  "verdict": "tunisian",
+  "lookalike": false,
+  "reason": "Tunisian word for wormwood plant (Artemisia herba-alba)"
+ },
+ {
+  "id": "cand-0655",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "شڨ"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D8%B4%DA%A8"
+   }
+  ],
+  "verdict": "tunisian",
+  "lookalike": false,
+  "reason": "Variant spelling of chagg meaning to split or crack"
+ },
+ {
+  "id": "cand-0656",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "صال"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D8%B5%D8%A7%D9%84"
+   }
+  ],
+  "verdict": "msa",
+  "lookalike": false,
+  "reason": "Standard Arabic verb meaning to roam or prance"
+ },
+ {
+  "id": "cand-0658",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "صب"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D8%B5%D8%A8"
+   }
+  ],
+  "verdict": "tunisian",
+  "lookalike": false,
+  "reason": "Used in Tunisian meaning to pour or rain heavily"
+ },
+ {
+  "id": "cand-0659",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "صب على راس"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D8%B5%D8%A8_%D8%B9%D9%84%D9%89_%D8%B1%D8%A7%D8%B3"
+   }
+  ],
+  "verdict": "tunisian",
+  "lookalike": false,
+  "reason": "Tunisian expression meaning to snitch or inform on someone"
+ },
+ {
+  "id": "cand-0662",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "صطاد"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D8%B5%D8%B7%D8%A7%D8%AF"
+   }
+  ],
+  "verdict": "tunisian",
+  "lookalike": false,
+  "reason": "Tunisian dialectal variant for to hunt or fish"
+ },
+ {
+  "id": "cand-0663",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "صفار"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D8%B5%D9%81%D8%A7%D8%B1"
+   }
+  ],
+  "verdict": "tunisian",
+  "lookalike": false,
+  "reason": "Tunisian word for egg yolk or yellowness"
+ },
+ {
+  "id": "cand-0665",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "صوحب"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D8%B5%D9%88%D8%AD%D8%A8"
+   }
+  ],
+  "verdict": "tunisian",
+  "lookalike": false,
+  "reason": "Used in Tunisian meaning to befriend"
+ },
+ {
+  "id": "cand-0666",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "صور"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D8%B5%D9%88%D8%B1"
+   }
+  ],
+  "verdict": "tunisian",
+  "lookalike": false,
+  "reason": "Used in Tunisian meaning to take pictures or draw"
+ },
+ {
+  "id": "cand-0667",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "ضرب"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D8%B6%D8%B1%D8%A8"
+   }
+  ],
+  "verdict": "tunisian",
+  "lookalike": false,
+  "reason": "Used in Tunisian meaning to hit"
+ },
+ {
+  "id": "cand-0680",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "عبا"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D8%B9%D8%A8%D8%A7"
+   }
+  ],
+  "verdict": "tunisian",
+  "lookalike": false,
+  "reason": "Tunisian verb meaning to fill up"
+ },
+ {
+  "id": "cand-0682",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "عجب"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D8%B9%D8%AC%D8%A8"
+   }
+  ],
+  "verdict": "tunisian",
+  "lookalike": false,
+  "reason": "Used in Tunisian meaning to please or wonder"
+ },
+ {
+  "id": "cand-0685",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "عطس"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D8%B9%D8%B7%D8%B3"
+   }
+  ],
+  "verdict": "tunisian",
+  "lookalike": false,
+  "reason": "Tunisian verb meaning to sneeze"
+ },
+ {
+  "id": "cand-0686",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "عطش"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D8%B9%D8%B7%D8%B4"
+   }
+  ],
+  "verdict": "tunisian",
+  "lookalike": false,
+  "reason": "Tunisian verb meaning to be thirsty"
+ },
+ {
+  "id": "cand-0687",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "علق"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D8%B9%D9%84%D9%82"
+   }
+  ],
+  "verdict": "tunisian",
+  "lookalike": false,
+  "reason": "Used in Tunisian meaning to hang or get stuck"
+ },
+ {
+  "id": "cand-0691",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "عمل جو"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D8%B9%D9%85%D9%84_%D8%AC%D9%88"
+   }
+  ],
+  "verdict": "tunisian",
+  "lookalike": false,
+  "reason": "Tunisian idiom meaning to have a good time"
+ },
+ {
+  "id": "cand-0692",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "عمل روحو"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D8%B9%D9%85%D9%84_%D8%B1%D9%88%D8%AD%D9%88"
+   }
+  ],
+  "verdict": "tunisian",
+  "lookalike": false,
+  "reason": "Tunisian idiom meaning to pretend"
+ },
+ {
+  "id": "cand-0693",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "عمل كوردة"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D8%B9%D9%85%D9%84_%D9%83%D9%88%D8%B1%D8%AF%D8%A9"
+   }
+  ],
+  "verdict": "tunisian",
+  "lookalike": false,
+  "reason": "Tunisian expression meaning to scheme or conspire"
+ },
+ {
+  "id": "cand-0694",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "عمل كيف"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D8%B9%D9%85%D9%84_%D9%83%D9%8A%D9%81"
+   }
+  ],
+  "verdict": "tunisian",
+  "lookalike": false,
+  "reason": "Tunisian idiom meaning to enjoy oneself thoroughly"
+ },
+ {
+  "id": "cand-0695",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "عمل وقيت"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D8%B9%D9%85%D9%84_%D9%88%D9%82%D9%8A%D8%AA"
+   }
+  ],
+  "verdict": "tunisian",
+  "lookalike": false,
+  "reason": "Tunisian expression meaning to take some time out"
+ },
+ {
+  "id": "cand-0696",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "عيا"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D8%B9%D9%8A%D8%A7"
+   }
+  ],
+  "verdict": "tunisian",
+  "lookalike": false,
+  "reason": "Used in Tunisian meaning to get tired or to scream"
+ },
+ {
+  "id": "cand-0698",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "عيط"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D8%B9%D9%8A%D8%B7"
+   }
+  ],
+  "verdict": "tunisian",
+  "lookalike": false,
+  "reason": "Tunisian verb meaning to shout or call someone"
+ },
+ {
+  "id": "cand-0703",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "غدر"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D8%BA%D8%AF%D8%B1"
+   }
+  ],
+  "verdict": "msa",
+  "lookalike": false,
+  "reason": "Standard Arabic word for betrayal, understood but not a primary colloquialism on its own."
+ },
+ {
+  "id": "cand-0704",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "غرغر"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D8%BA%D8%B1%D8%BA%D8%B1"
+   }
+  ],
+  "verdict": "tunisian",
+  "lookalike": false,
+  "reason": "Used in Tunisian meaning to gurgle or overwhelm with liquid."
+ },
+ {
+  "id": "cand-0705",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "غسل وشلل"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D8%BA%D8%B3%D9%84_%D9%88%D8%B4%D9%84%D9%84"
+   }
+  ],
+  "verdict": "tunisian",
+  "lookalike": false,
+  "reason": "Common Tunisian phrase meaning wash and rinse."
+ },
+ {
+  "id": "cand-0711",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "فات"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D9%81%D8%A7%D8%AA"
+   }
+  ],
+  "verdict": "tunisian",
+  "lookalike": false,
+  "reason": "Shared Maghrebi word meaning passed or exceeded."
+ },
+ {
+  "id": "cand-0717",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "فاق"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D9%81%D8%A7%D9%82"
+   }
+  ],
+  "verdict": "tunisian",
+  "lookalike": false,
+  "reason": "Shared Maghrebi verb meaning to wake up or realize."
+ },
+ {
+  "id": "cand-0720",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "فجع"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D9%81%D8%AC%D8%B9"
+   }
+  ],
+  "verdict": "tunisian",
+  "lookalike": false,
+  "reason": "Means to scare or startle in Tunisian and other dialects."
+ },
+ {
+  "id": "cand-0721",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "فد"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D9%81%D8%AF"
+   }
+  ],
+  "verdict": "tunisian",
+  "lookalike": false,
+  "reason": "Tunisian verb meaning to get bored or fed up."
+ },
+ {
+  "id": "cand-0730",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "فرفط"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D9%81%D8%B1%D9%81%D8%B7"
+   }
+  ],
+  "verdict": "tunisian",
+  "lookalike": false,
+  "reason": "Tunisian verb meaning to scatter or flutter."
+ },
+ {
+  "id": "cand-0732",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "فرك"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D9%81%D8%B1%D9%83"
+   }
+  ],
+  "verdict": "tunisian",
+  "lookalike": false,
+  "reason": "Maghrebi dialect word meaning to rub or peel."
+ }
+]

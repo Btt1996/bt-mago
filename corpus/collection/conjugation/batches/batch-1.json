@@ -1,0 +1,907 @@
+[
+ {
+  "id": "cand-0041",
+  "priority": 1,
+  "forms": {
+   "arabic": [
+    "تحب"
+   ],
+   "arabizi": [
+    "t7eb"
+   ],
+   "latin": [
+    "thib"
+   ]
+  },
+  "sources": [
+   {
+    "name": "sa9si.com top-100",
+    "locator": "https://sa9si.com/en/tunisian/t7eb/"
+   },
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D8%AA%D8%AD%D8%A8"
+   },
+   {
+    "name": "Peace Corps dictionary (1977)",
+    "locator": "https://archive.org/stream/ED183017/ED183017_djvu.txt"
+   }
+  ],
+  "verdict": "tunisian",
+  "lookalike": false,
+  "reason": "Verb meaning 'you want' or 'you love' ('t7eb'), used in Tunisian."
+ },
+ {
+  "id": "cand-0053",
+  "priority": 1,
+  "forms": {
+   "arabic": [
+    "تعرف"
+   ],
+   "arabizi": [
+    "ta3ref",
+    "3traf",
+    "t3arrif",
+    "it3arrif",
+    "ta3rif",
+    "tarfa3"
+   ],
+   "latin": [
+    "tarf"
+   ]
+  },
+  "sources": [
+   {
+    "name": "sa9si.com top-100",
+    "locator": "https://sa9si.com/en/tunisian/ta3ref/"
+   },
+   {
+    "name": "Peace Corps dictionary (1977)",
+    "locator": "https://archive.org/stream/ED183017/ED183017_djvu.txt"
+   }
+  ],
+  "verdict": "tunisian",
+  "lookalike": false,
+  "reason": "Standard verb for 'you know' / 'you recognize' in Tunisian."
+ },
+ {
+  "id": "cand-0250",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "آيمى"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D8%A2%D9%8A%D9%85%D9%89"
+   }
+  ],
+  "verdict": "unsure",
+  "lookalike": true,
+  "reason": "Uncommon or misspelled interrogative, not standard Tunisian"
+ },
+ {
+  "id": "cand-0259",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "ادى"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D8%A7%D8%AF%D9%89"
+   }
+  ],
+  "verdict": "msa",
+  "lookalike": false,
+  "reason": "Standard Arabic verb meaning to perform or lead."
+ },
+ {
+  "id": "cand-0279",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "امن"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D8%A7%D9%85%D9%86"
+   }
+  ],
+  "verdict": "msa",
+  "lookalike": false,
+  "reason": "Standard Arabic root/word for security or believing."
+ },
+ {
+  "id": "cand-0281",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "انتاڨرا"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D8%A7%D9%86%D8%AA%D8%A7%DA%A8%D8%B1%D8%A7"
+   }
+  ],
+  "verdict": "other",
+  "lookalike": false,
+  "reason": "Not a standard Tunisian word."
+ },
+ {
+  "id": "cand-0282",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "انتاڨرى"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D8%A7%D9%86%D8%AA%D8%A7%DA%A8%D8%B1%D9%89"
+   }
+  ],
+  "verdict": "other",
+  "lookalike": false,
+  "reason": "Not a standard Tunisian word."
+ },
+ {
+  "id": "cand-0293",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "بات"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D8%A8%D8%A7%D8%AA"
+   }
+  ],
+  "verdict": "tunisian",
+  "lookalike": true,
+  "reason": "Verb meaning to spend the night, shared across Maghreb dialects."
+ },
+ {
+  "id": "cand-0309",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "بح"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D8%A8%D8%AD"
+   }
+  ],
+  "verdict": "tunisian",
+  "lookalike": false,
+  "reason": "Tunisian slang meaning gone, finished, or nothing left"
+ },
+ {
+  "id": "cand-0312",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "بدل"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D8%A8%D8%AF%D9%84"
+   }
+  ],
+  "verdict": "tunisian",
+  "lookalike": false,
+  "reason": "Shared North African verb meaning to change"
+ },
+ {
+  "id": "cand-0313",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "براكى"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D8%A8%D8%B1%D8%A7%D9%83%D9%89"
+   }
+  ],
+  "verdict": "algerian",
+  "lookalike": true,
+  "reason": "Common in Algerian Arabic for mugging/highway robbery (barakage)"
+ },
+ {
+  "id": "cand-0317",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "برك"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D8%A8%D8%B1%D9%83"
+   }
+  ],
+  "verdict": "tunisian",
+  "lookalike": false,
+  "reason": "Used in Tunisian and Algerian meaning only / just"
+ },
+ {
+  "id": "cand-0322",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "برى"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D8%A8%D8%B1%D9%89"
+   }
+  ],
+  "verdict": "tunisian",
+  "lookalike": false,
+  "reason": "Common Tunisian imperative meaning go"
+ },
+ {
+  "id": "cand-0325",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "بزنس"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D8%A8%D8%B2%D9%86%D8%B3"
+   }
+  ],
+  "verdict": "tunisian",
+  "lookalike": false,
+  "reason": "Modern loanword used in Tunisian youth slang for business/hustle"
+ },
+ {
+  "id": "cand-0327",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "بشم"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D8%A8%D8%B4%D9%85"
+   }
+  ],
+  "verdict": "tunisian",
+  "lookalike": false,
+  "reason": "Tunisian verb meaning to overeat to the point of sickness"
+ },
+ {
+  "id": "cand-0330",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "بطى"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D8%A8%D8%B7%D9%89"
+   }
+  ],
+  "verdict": "tunisian",
+  "lookalike": false,
+  "reason": "Tunisian verb meaning to be late or take too long"
+ },
+ {
+  "id": "cand-0332",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "بعبص"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D8%A8%D8%B9%D8%A8%D8%B5"
+   }
+  ],
+  "verdict": "tunisian",
+  "lookalike": false,
+  "reason": "Tunisian slang meaning to meddle, tamper, or ruin something"
+ },
+ {
+  "id": "cand-0333",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "بعث"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D8%A8%D8%B9%D8%AB"
+   }
+  ],
+  "verdict": "tunisian",
+  "lookalike": false,
+  "reason": "Used in Tunisian meaning to send, or in slang 'baathou' (dismissed him)"
+ },
+ {
+  "id": "cand-0339",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "بقى"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D8%A8%D9%82%D9%89"
+   }
+  ],
+  "verdict": "tunisian",
+  "lookalike": false,
+  "reason": "Shared North African verb meaning to stay or remain"
+ },
+ {
+  "id": "cand-0341",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "بل"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D8%A8%D9%84"
+   }
+  ],
+  "verdict": "msa",
+  "lookalike": true,
+  "reason": "Classical Arabic verb meaning to wet"
+ },
+ {
+  "id": "cand-0345",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "بلوكا"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D8%A8%D9%84%D9%88%D9%83%D8%A7"
+   }
+  ],
+  "verdict": "tunisian",
+  "lookalike": false,
+  "reason": "Modern adapted verb meaning to block"
+ },
+ {
+  "id": "cand-0346",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "بنان"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D8%A8%D9%86%D8%A7%D9%86"
+   }
+  ],
+  "verdict": "tunisian",
+  "lookalike": false,
+  "reason": "Shared word for bananas"
+ },
+ {
+  "id": "cand-0352",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "بى"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D8%A8%D9%89"
+   }
+  ],
+  "verdict": "other",
+  "lookalike": false,
+  "reason": "Too fragmentary or non-standard abbreviation."
+ },
+ {
+  "id": "cand-0353",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "بياض"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D8%A8%D9%8A%D8%A7%D8%B6"
+   }
+  ],
+  "verdict": "tunisian",
+  "lookalike": false,
+  "reason": "Means painter/whitewasher in Tunisian Derja, also MSA for whiteness."
+ },
+ {
+  "id": "cand-0361",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "تبلوكا"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D8%AA%D8%A8%D9%84%D9%88%D9%83%D8%A7"
+   }
+  ],
+  "verdict": "tunisian",
+  "lookalike": true,
+  "reason": "Borrowed from French (bloqué), common slang in Tunisian to mean stuck."
+ },
+ {
+  "id": "cand-0362",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "تبنن"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D8%AA%D8%A8%D9%86%D9%86"
+   }
+  ],
+  "verdict": "tunisian",
+  "lookalike": false,
+  "reason": "To find something delicious or savor it, used in Tunisian."
+ },
+ {
+  "id": "cand-0363",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "تبهنس"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D8%AA%D8%A8%D9%87%D9%86%D8%B3"
+   }
+  ],
+  "verdict": "tunisian",
+  "lookalike": false,
+  "reason": "To act hypocritically or play dumb, common Tunisian verb."
+ },
+ {
+  "id": "cand-0364",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "تثاوب"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D8%AA%D8%AB%D8%A7%D9%88%D8%A8"
+   }
+  ],
+  "verdict": "msa",
+  "lookalike": false,
+  "reason": "Standard Arabic word for yawning."
+ },
+ {
+  "id": "cand-0365",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "تجبد"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D8%AA%D8%AC%D8%A8%D8%AF"
+   }
+  ],
+  "verdict": "tunisian",
+  "lookalike": false,
+  "reason": "To withdraw or pull back, common in Tunisian Derja."
+ },
+ {
+  "id": "cand-0366",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "تحبب"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D8%AA%D8%AD%D8%A8%D8%A8"
+   }
+  ],
+  "verdict": "msa",
+  "lookalike": false,
+  "reason": "Standard Arabic for becoming affectionate or forming granules."
+ },
+ {
+  "id": "cand-0367",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "تحط"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D8%AA%D8%AD%D8%B7"
+   }
+  ],
+  "verdict": "tunisian",
+  "lookalike": false,
+  "reason": "To land or put down, used in Tunisian and general Arabic."
+ },
+ {
+  "id": "cand-0368",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "تحطط"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D8%AA%D8%AD%D8%B7%D8%B7"
+   }
+  ],
+  "verdict": "tunisian",
+  "lookalike": false,
+  "reason": "To settle down or pitch camp, used in Tunisian contexts."
+ },
+ {
+  "id": "cand-0369",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "تحل"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D8%AA%D8%AD%D9%84"
+   }
+  ],
+  "verdict": "tunisian",
+  "lookalike": false,
+  "reason": "To open or be solved, common in Tunisian and other dialects."
+ },
+ {
+  "id": "cand-0370",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "تخادم"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D8%AA%D8%AE%D8%A7%D8%AF%D9%85"
+   }
+  ],
+  "verdict": "tunisian",
+  "lookalike": false,
+  "reason": "To work together or interact in a working manner, Tunisian usage."
+ },
+ {
+  "id": "cand-0372",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "ترانى"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D8%AA%D8%B1%D8%A7%D9%86%D9%89"
+   }
+  ],
+  "verdict": "tunisian",
+  "lookalike": true,
+  "reason": "To train (sports), from French s'entraîner, used in Tunisian youth slang."
+ },
+ {
+  "id": "cand-0373",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "ترايهاردى"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D8%AA%D8%B1%D8%A7%D9%8A%D9%87%D8%A7%D8%B1%D8%AF%D9%89"
+   }
+  ],
+  "verdict": "tunisian",
+  "lookalike": true,
+  "reason": "Gaming slang 'tryhard' adapted into Tunisian Arabizi/Derja."
+ },
+ {
+  "id": "cand-0374",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "ترصت"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D8%AA%D8%B1%D8%B5%D8%AA"
+   }
+  ],
+  "verdict": "tunisian",
+  "lookalike": false,
+  "reason": "Tunisian expression meaning circumstances forced someone into a tough spot."
+ },
+ {
+  "id": "cand-0375",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "ترفك"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D8%AA%D8%B1%D9%81%D9%83"
+   }
+  ],
+  "verdict": "tunisian",
+  "lookalike": false,
+  "reason": "To hustle or scramble for money/living in Tunisian slang."
+ },
+ {
+  "id": "cand-0378",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "ترينى"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D8%AA%D8%B1%D9%8A%D9%86%D9%89"
+   }
+  ],
+  "verdict": "tunisian",
+  "lookalike": true,
+  "reason": "Variant of ترانى, to train or practice sports."
+ },
+ {
+  "id": "cand-0379",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "تزلبط"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D8%AA%D8%B2%D9%84%D8%A8%D8%B7"
+   }
+  ],
+  "verdict": "tunisian",
+  "lookalike": false,
+  "reason": "To slip or make a fool of oneself, Tunisian slang."
+ },
+ {
+  "id": "cand-0380",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "تزيلف"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D8%AA%D8%B2%D9%8A%D9%84%D9%81"
+   }
+  ],
+  "verdict": "tunisian",
+  "lookalike": false,
+  "reason": "To singe or clean hair off a sheep's head, Tunisian usage."
+ },
+ {
+  "id": "cand-0381",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "تسال"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D8%AA%D8%B3%D8%A7%D9%84"
+   }
+  ],
+  "verdict": "tunisian",
+  "lookalike": false,
+  "reason": "To owe or be owed money, common in Tunisian Derja."
+ },
+ {
+  "id": "cand-0382",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "تسكبن"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D8%AA%D8%B3%D9%83%D8%A8%D9%86"
+   }
+  ],
+  "verdict": "tunisian",
+  "lookalike": false,
+  "reason": "To act like a scoundrel or be sneaky, Tunisian slang."
+ },
+ {
+  "id": "cand-0383",
+  "priority": 2,
+  "forms": {
+   "arabic": [
+    "تسكر"
+   ],
+   "arabizi": [],
+   "latin": []
+  },
+  "sources": [
+   {
+    "name": "EN Wiktionary",
+    "locator": "https://en.wiktionary.org/wiki/%D8%AA%D8%B3%D9%83%D8%B1"
+   }
+  ],
+  "verdict": "tunisian",
+  "lookalike": false,
+  "reason": "To get drunk or to close, common in Tunisian."
+ }
+]

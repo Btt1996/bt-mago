@@ -1,0 +1,44 @@
+{
+  "raw": {
+    "sa9si top-100": 100,
+    "EN Wiktionary lemmas": 806,
+    "FR Wiktionary (arabe tunisien)": 92,
+    "Wiktionary Swadesh list rows": 207,
+    "Peace Corps parenthetical chunks": 25723,
+    "Peace Corps distinct transcription tokens": 17131,
+    "Peace Corps tokens freq>=3": 1174,
+    "Peace Corps tokens freq==2": 1800
+  },
+  "merged": {},
+  "dropped_other_script_en": [
+    "צוק"
+  ],
+  "dropped_fr_single_char_digit": [
+    "2",
+    "3",
+    "5"
+  ],
+  "english_wordlist": "dwyl/english-words words_alpha.txt, 370105 words",
+  "final_pool": 2041,
+  "per_source_after_dedup": {
+    "sa9si.com top-100": 100,
+    "EN Wiktionary": 805,
+    "EN Wiktionary Swadesh list": 169,
+    "Peace Corps dictionary (1977)": 1009,
+    "FR Wiktionary": 89
+  },
+  "by_priority": {
+    "1": 98,
+    "2": 988,
+    "3": 955
+  },
+  "by_pos": {
+    "unknown": 1221,
+    "other": 75,
+    "verb": 276,
+    "adverb": 111,
+    "adjective": 31,
+    "noun": 327
+  },
+  "multi_source_records": 104
+}

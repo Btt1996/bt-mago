@@ -3,7 +3,8 @@ sys.path.insert(0, os.path.join(os.path.dirname(__file__), ".."))
 from fastapi.testclient import TestClient
 from app.main import app
 from app.language import detect_language
-c = TestClient(app)
+from conftest import authenticate
+c = authenticate(TestClient(app))
 
 def test_health():
     r = c.get("/health"); assert r.status_code == 200 and r.json()["status"] == "ok"

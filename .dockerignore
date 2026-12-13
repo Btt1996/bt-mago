@@ -1,0 +1,20 @@
+# API image build context (repository root). Keep secrets, venvs, node
+# modules and runtime data out of the context entirely.
+.git
+.env
+.env.*
+.venv
+.venv-*
+venv
+__pycache__
+.pytest_cache
+node_modules
+apps/web/node_modules
+apps/web/.next
+apps/api/data
+*.sqlite3
+*.sqlite3-wal
+*.sqlite3-shm
+*.log
+training
+brand
