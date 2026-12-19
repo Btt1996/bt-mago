@@ -1,3 +1,5 @@
+<p align="center"><img src="https://raw.githubusercontent.com/Btt1996/bt-design/main/assets/icons/mago-gpt-fluid-85-15-1024.png" alt="MAGO GPT icon" width="128" /></p>
+
 ![MAGO GPT — Intelligence born in Carthage](docs/images/mago-brand-hero.jpg)
 
 <div align="center">
