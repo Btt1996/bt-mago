@@ -108,8 +108,7 @@ questions can pass through a deterministic
 not Derja — covering 87 of a referenced top-100 list by exact match. Its
 public regression report records 383/383 checks passing.
 
-This is progress, not acceptance. The 239 growth entries still need native
-review, implicit and multi-turn lexical questions remain difficult, and a
+This is progress, not acceptance. Native-speaker review is complete: 419/419 judged (239 words + 180 verbs), although implicit and multi-turn lexical questions remain difficult, and a
 fresh acceptance process still has to be completed before any public-use
 claim.
 
