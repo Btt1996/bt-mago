@@ -1,10 +1,14 @@
-<p align="center"><img src="https://raw.githubusercontent.com/Btt1996/bt-design/main/assets/icons/mago-gpt-fluid-85-15-1024.png" alt="MAGO GPT icon" width="128" /></p>
+<p align="center"><img src="https://raw.githubusercontent.com/Btt1996/bt-design/main/assets/icons/mago-gpt-fluid-85-15-1024.png" alt="BT MAGO icon" width="128" /></p>
 
-![MAGO GPT — Intelligence born in Carthage](docs/images/mago-brand-hero.jpg)
+![BT MAGO — Intelligence born in Carthage](docs/images/mago-brand-hero.jpg)
 
 <div align="center">
 
-# MAGO GPT
+# BT MAGO
+
+**Morphology-Aware, Attestation-Gated Generative Orchestrator**
+
+*BT MAGO (formerly MAGO GPT) — Derja-first language intelligence (Derja, Arabic, French, English). Intelligence born in Carthage.*
 
 **Tunisian Derja, measured honestly.**
 
@@ -25,7 +29,7 @@ code-switching in between.
 
 ---
 
-MAGO is named after **Mago**, the Carthaginian agricultural writer whose work
+BT MAGO is named after **Mago**, the Carthaginian agricultural writer whose work
 Rome chose to preserve after Carthage fell. The project asks a practical
 question: can a small, open, carefully audited system understand Tunisian
 Derja without pretending to know words it has never seen?
@@ -36,7 +40,7 @@ confidence, and the discipline to say *“I don't know”* when an expression is
 not attested.
 
 > [!IMPORTANT]
-> **MAGO is early research software, not a production service or an accepted
+> **BT MAGO is early research software, not a production service or an accepted
 > public beta.** It is not widely used, has not been validated by a
 > native-speaker panel, and should not be relied on for public use yet.
 
@@ -45,16 +49,16 @@ not attested.
 There are two public states of the project. Keeping them separate is part of
 the honesty of this repository.
 
-|  | `main` | [`mission6-frontend-team`](https://github.com/Btt1996/mago-gpt/tree/mission6-frontend-team) |
+|  | `main` | [`mission6-frontend-team`](https://github.com/Btt1996/bt-mago/tree/mission6-frontend-team) |
 |---|---|---|
 | **Purpose** | The original, simple MVP | The active trust, security, and frontend branch |
 | **Application** | Next.js chat UI and FastAPI API; streaming, RTL, history, provider interface | Board-v2 interface, mobile navigation, anonymous sessions, conversation ownership, SQLite persistence, and quotas |
 | **Language work** | 40-record authored seed, knowledge base, retrieval, and 150-question benchmark | Attestation gate with 277 cited entries, expanded corpus work, stricter AUD-030 scoring, and a native-review checklist |
 | **Safety** | Local development only; in-memory conversations and no real authentication | Session and ownership code is present, but acceptance and production proof are still pending |
-| **Checks** | API tests and recorded benchmark runs | [Docker proof workflow](https://github.com/Btt1996/mago-gpt/blob/mission6-frontend-team/.github/workflows/docker-proof.yml), API tests, one-origin smoke test, restart persistence, and backup/restore checks |
+| **Checks** | API tests and recorded benchmark runs | [Docker proof workflow](https://github.com/Btt1996/bt-mago/blob/mission6-frontend-team/.github/workflows/docker-proof.yml), API tests, one-origin smoke test, restart persistence, and backup/restore checks |
 
 The active branch has **not** been merged into `main`. Its Docker proof passed
-in [GitHub Actions run 49056706809](https://github.com/Btt1996/mago-gpt/actions/runs/49056706809),
+in [GitHub Actions run 49056706809](https://github.com/Btt1996/bt-mago/actions/runs/49056706809),
 and the branch includes the Next.js 14.2.35 security update. Those are
 engineering checks, not proof that the language system is ready for launch.
 
@@ -71,7 +75,7 @@ Low-resource language work therefore has two linked problems:
 2. **Trust** — proving that the system can distinguish a real expression
    from a plausible invention.
 
-MAGO works on both, but trust comes first. Dataset size does not excuse
+BT MAGO works on both, but trust comes first. Dataset size does not excuse
 confident hallucination.
 
 ## Evidence, including the failure
@@ -99,7 +103,7 @@ Then the independent Mission 5 audit found the problem those scores missed:
 
 That failure changed the project. On the active branch, explicit lexical
 questions can pass through a deterministic
-[attestation gate](https://github.com/Btt1996/mago-gpt/blob/mission6-frontend-team/corpus/ATTESTATION_GATE.md):
+[attestation gate](https://github.com/Btt1996/bt-mago/blob/mission6-frontend-team/corpus/ATTESTATION_GATE.md):
 277 entries with cited external evidence — 273 Derja and 4 attested as
 not Derja — covering 87 of a referenced top-100 list by exact match. Its
 public regression report records 383/383 checks passing.
@@ -123,10 +127,10 @@ underlying record.
 - Corpus schema, provenance rules, and a cleaning pipeline
 - On the active branch: the attestation gate, cited lexicon, anonymous
   sessions, SQLite persistence, Docker proof, and mobile smoke reports
-- LoRA/QLoRA scaffolding and research notes — **no trained MAGO model is
+- LoRA/QLoRA scaffolding and research notes — **no trained BT MAGO model is
   claimed here**
 
-![MAGO GPT in its Tyrian purple and antique gold identity](docs/images/mago-features-alt.jpg)
+![BT MAGO in its Tyrian purple and antique gold identity](docs/images/mago-features-alt.jpg)
 
 ## Quick start (`main`)
 
@@ -191,8 +195,8 @@ deterministically by the attestation gate before a model provider is called,
 and conversations are owned by anonymous server-issued sessions in SQLite.
 
 More detail is in [docs/architecture.md](docs/architecture.md) and the active
-branch's [gate integration](https://github.com/Btt1996/mago-gpt/blob/mission6-frontend-team/docs/GATE_INTEGRATION_REPORT.md)
-and [session reports](https://github.com/Btt1996/mago-gpt/blob/mission6-frontend-team/docs/AUD007_REPORT.md).
+branch's [gate integration](https://github.com/Btt1996/bt-mago/blob/mission6-frontend-team/docs/GATE_INTEGRATION_REPORT.md)
+and [session reports](https://github.com/Btt1996/bt-mago/blob/mission6-frontend-team/docs/AUD007_REPORT.md).
 
 ## Repository guide
 
@@ -233,7 +237,7 @@ Please do not submit scraped private conversations, unlicensed text, invented
 examples presented as evidence, or benchmark answers designed to inflate a
 score. A smaller cited record is worth more than a larger doubtful one.
 
-MAGO GPT is maintained by **Ahmed Taboubi**
+BT MAGO is maintained by **Ahmed Taboubi**
 ([@Btt1996](https://github.com/Btt1996)), an independent AI researcher and
 data scientist in Tunisia.
 
@@ -243,7 +247,7 @@ The code is available under the [MIT License](LICENSE).
 
 That licence does not automatically relicense third-party or
 third-party-derived language material. The active branch's
-[DATA_NOTICE.md](https://github.com/Btt1996/mago-gpt/blob/mission6-frontend-team/DATA_NOTICE.md)
+[DATA_NOTICE.md](https://github.com/Btt1996/bt-mago/blob/mission6-frontend-team/DATA_NOTICE.md)
 explains the distinction, including attribution and share-alike duties for
 Wiktionary-derived records. Check the provenance of a record before reusing
 it.
