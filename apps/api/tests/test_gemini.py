@@ -36,7 +36,7 @@ def test_gemini_chat_maps_messages_and_extracts_text():
     assert seen["key_header"] == "test-key-not-real"
     roles = [c["role"] for c in seen["body"]["contents"]]
     assert roles == ["user", "model", "user"]  # assistant -> model
-    assert "MAGO GPT" in seen["body"]["systemInstruction"]["parts"][0]["text"]
+    assert "BT MAGO" in seen["body"]["systemInstruction"]["parts"][0]["text"]
 
 
 def test_gemini_stream_parses_sse():

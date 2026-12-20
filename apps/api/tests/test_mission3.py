@@ -57,7 +57,7 @@ def test_route_french():
 def test_system_prompt_has_routing_suffix():
     p = build_system_prompt([{"role": "user", "content": "chnahwelek, labas?"}],
                             with_retrieval=False)
-    assert "Arabizi" in p and "MAGO GPT" in p
+    assert "Arabizi" in p and "BT MAGO" in p
 
 
 # --- system-instruction content (failure classes: hallucination, vocabulary, format)
@@ -85,7 +85,7 @@ def test_gemini_generation_config_defaults():
     cfg = payload["generationConfig"]
     assert cfg["maxOutputTokens"] == 2048
     assert cfg["temperature"] == 0.4
-    assert "MAGO GPT" in payload["systemInstruction"]["parts"][0]["text"]
+    assert "BT MAGO" in payload["systemInstruction"]["parts"][0]["text"]
 
 
 def test_gemini_payload_includes_retrieval_for_relevant_query():

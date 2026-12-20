@@ -3,8 +3,8 @@ import './globals.css';
 import 'highlight.js/styles/github-dark.css';
 
 export const metadata: Metadata = {
-  title: 'MAGO GPT — Intelligence born in Carthage',
-  description: "Tunisia's multilingual AI assistant: Derja, Arabic, French, English.",
+  title: 'BT MAGO — Intelligence born in Carthage',
+  description: "BT MAGO — Morphology-Aware, Attestation-Gated Generative Orchestrator. Tunisia's multilingual AI assistant: Derja, Arabic, French, English.",
 };
 
 export const viewport: Viewport = {

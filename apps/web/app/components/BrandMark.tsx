@@ -12,7 +12,7 @@ export function BrandMark({ variant = 'full' }: BrandMarkProps) {
         <path d="M48 96 L22 204 L68 204 L86 96 Z M114 96 L132 204 L178 204 L152 96 Z M86 96 L114 96 L100 196 Z" />
       </svg>
       <span className="mg-wordmark">
-        <span><strong>MAGO</strong> <small>GPT</small></span>
+        <span><strong>BT MAGO</strong></span>
         {variant === 'full' && <em>Intelligence born in Carthage</em>}
       </span>
     </span>

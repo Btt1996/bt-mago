@@ -88,7 +88,7 @@ def _cors_origins(env) -> list[str]:
 
 _cors = _cors_origins(os.environ)
 
-app = FastAPI(title="MAGO GPT API", version="0.1.0")
+app = FastAPI(title="BT MAGO API", version="0.1.0")
 app.add_middleware(
     CORSMiddleware, allow_origins=_cors, allow_credentials=True,
     allow_methods=["GET", "POST", "DELETE", "OPTIONS"],

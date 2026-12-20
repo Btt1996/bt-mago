@@ -5,19 +5,19 @@ from ..language import detect_language
 
 # DEMO MODE: no model, no network. Heuristic, canned-but-useful replies.
 REPLIES = {
- "derja": "أهلا بيك في **MAGO GPT** — أنا في وضع التجربة (demo mode)، ما فمّاش موديل مربوط توّة. نفهم الدارجة التونسية، العربية، الفرنسية والإنجليزية. اسألني على تونس، على قرطاج وماغو، ولا جرّب تبدّل اللغة من القائمة الفوق.",
- "arabic": "أهلاً بك في **MAGO GPT** — أنا في وضع التجربة (demo mode) ولا يوجد نموذج مربوط حالياً. أفهم الدارجة التونسية والعربية والفرنسية والإنجليزية. اسألني عن تونس أو قرطاج أو جرّب تغيير اللغة.",
- "french": "Bienvenue sur **MAGO GPT** — je suis en mode démo, aucun modèle n'est connecté pour l'instant. Je comprends la derja tunisienne, l'arabe, le français et l'anglais. Posez-moi une question sur la Tunisie, Carthage ou Mago.",
- "english": "Welcome to **MAGO GPT** — I'm in demo mode, so no live model is connected yet. I understand Tunisian Derja, Arabic, French and English. Ask me about Tunisia, Carthage, or Mago — or switch language above.",
+ "derja": "أهلا بيك في **BT MAGO** — أنا في وضع التجربة (demo mode)، ما فمّاش موديل مربوط توّة. نفهم الدارجة التونسية، العربية، الفرنسية والإنجليزية. اسألني على تونس، على قرطاج وماغو، ولا جرّب تبدّل اللغة من القائمة الفوق.",
+ "arabic": "أهلاً بك في **BT MAGO** — أنا في وضع التجربة (demo mode) ولا يوجد نموذج مربوط حالياً. أفهم الدارجة التونسية والعربية والفرنسية والإنجليزية. اسألني عن تونس أو قرطاج أو جرّب تغيير اللغة.",
+ "french": "Bienvenue sur **BT MAGO** — je suis en mode démo, aucun modèle n'est connecté pour l'instant. Je comprends la derja tunisienne, l'arabe, le français et l'anglais. Posez-moi une question sur la Tunisie, Carthage ou Mago.",
+ "english": "Welcome to **BT MAGO** — I'm in demo mode, so no live model is connected yet. I understand Tunisian Derja, Arabic, French and English. Ask me about Tunisia, Carthage, or Mago — or switch language above.",
 }
 FACTS = [
  (r"mago|ماغو|carthage|قرطاج", {
-   "english": "**Mago** was a Carthaginian agricultural writer whose 28-volume treatise was translated into Latin on the Roman Senate's orders after Carthage fell — a rare honour. MAGO GPT is named after him: *Intelligence born in Carthage.*",
-   "french": "**Mago** était un agronome carthaginois dont le traité en 28 volumes fut traduit en latin sur ordre du Sénat romain après la chute de Carthage. MAGO GPT porte son nom : *Intelligence born in Carthage.*",
-   "arabic": "**ماغو** كان عالماً قرطاجياً في الفلاحة، وكتابه في 28 مجلداً تُرجم إلى اللاتينية بأمر من مجلس الشيوخ الروماني بعد سقوط قرطاج. سُمّي MAGO GPT على اسمه.",
-   "derja": "**ماغو** كان عالم قرطاجي في الفلاحة، كتابو في 28 مجلد ترجموه للاتينية بأمر من الرومان بعد ما طاحت قرطاج. MAGO GPT تسمّى على اسمو."}),
+   "english": "**Mago** was a Carthaginian agricultural writer whose 28-volume treatise was translated into Latin on the Roman Senate's orders after Carthage fell — a rare honour. BT MAGO is named after him: *Intelligence born in Carthage.*",
+   "french": "**Mago** était un agronome carthaginois dont le traité en 28 volumes fut traduit en latin sur ordre du Sénat romain après la chute de Carthage. BT MAGO porte son nom : *Intelligence born in Carthage.*",
+   "arabic": "**ماغو** كان عالماً قرطاجياً في الفلاحة، وكتابه في 28 مجلداً تُرجم إلى اللاتينية بأمر من مجلس الشيوخ الروماني بعد سقوط قرطاج. سُمّي BT MAGO على اسمه.",
+   "derja": "**ماغو** كان عالم قرطاجي في الفلاحة، كتابو في 28 مجلد ترجموه للاتينية بأمر من الرومان بعد ما طاحت قرطاج. BT MAGO تسمّى على اسمو."}),
  (r"tunis|تونس|beja|باجة|sfax|صفاقس|sousse|سوسة", {
-   "english": "Tunisia 🇹🇳 — capital Tunis; other major cities include Sfax, Sousse and Béja in the north-west, known for agriculture. MAGO GPT's corpus work covers Béja/north-west, Tunis, Sfax and Sousse varieties of Derja.",
+   "english": "Tunisia 🇹🇳 — capital Tunis; other major cities include Sfax, Sousse and Béja in the north-west, known for agriculture. BT MAGO's corpus work covers Béja/north-west, Tunis, Sfax and Sousse varieties of Derja.",
    "french": "La Tunisie 🇹🇳 — capitale Tunis ; grandes villes : Sfax, Sousse et Béja au nord-ouest, région agricole. Le corpus MAGO couvre les variétés de Béja, Tunis, Sfax et Sousse.",
    "arabic": "تونس 🇹🇳 — العاصمة تونس، ومن مدنها صفاقس وسوسة وباجة في الشمال الغربي المشهورة بالفلاحة. يغطي مدوّنة MAGO لهجات باجة وتونس وصفاقس وسوسة.",
    "derja": "تونس 🇹🇳 — العاصمة تونس، وفمّا صفاقس وسوسة وباجة في الشمال الغربي المعروفة بالفلاحة. مدوّنة MAGO تغطي لهجات باجة وتونس وصفاقس وسوسة."}),
