@@ -40,8 +40,8 @@ svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke
 .mg-btn-outline{border:1px solid rgba(212,173,98,.62);background:rgba(84,32,95,.42);color:var(--text);font-weight:600}
 
 .mg-brand{display:inline-flex;align-items:center;gap:10px;min-width:0}
-.mg-brand svg{width:34px;height:38px;fill:var(--gold);stroke:none}
-.mg-brand-compact svg{width:26px;height:29px}
+.mg-brand img{width:34px;height:34px;border-radius:8px}
+.mg-brand-compact img{width:26px;height:26px;border-radius:6px}
 .mg-wordmark{display:flex;flex-direction:column;line-height:1.2;white-space:nowrap}
 .mg-wordmark strong{font-family:var(--display);font-size:1.35rem;font-weight:600;letter-spacing:.06em;color:var(--text)}
 .mg-wordmark small{font-size:.68rem;font-weight:600;letter-spacing:.18em;color:var(--gold)}
@@ -66,7 +66,7 @@ svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke
 
 .mg-empty{margin-top:10vh;text-align:center;padding:38px 24px 34px;border:1px solid rgba(212,173,98,.42);border-radius:24px;background:radial-gradient(circle at 50% 0,rgba(113,31,56,.72),transparent 68%),linear-gradient(145deg,var(--tyrian),#1B1024 72%);box-shadow:0 24px 70px rgba(0,0,0,.34)}
 .mg-empty .mg-brand{flex-direction:column;justify-content:center;gap:12px}
-.mg-empty .mg-brand svg{width:58px;height:64px}
+.mg-empty .mg-brand img{width:58px;height:58px;border-radius:13px}
 .mg-empty h1{margin-top:24px;font-family:var(--display);font-size:2.5rem;font-weight:500;line-height:1.2;color:var(--text)}
 .mg-empty p{max-width:30ch;margin:8px auto 0;color:var(--muted)}
 
