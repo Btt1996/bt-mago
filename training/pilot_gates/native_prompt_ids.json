@@ -1,0 +1,176 @@
+{
+  "count": 42,
+  "per_group": 6,
+  "prompts": [
+    {
+      "group": "advice_guidance",
+      "id": "syrinesmati_question_response:test-1739"
+    },
+    {
+      "group": "advice_guidance",
+      "id": "syrinesmati_question_response:test-5236"
+    },
+    {
+      "group": "advice_guidance",
+      "id": "syrinesmati_question_response:test-301"
+    },
+    {
+      "group": "advice_guidance",
+      "id": "syrinesmati_question_response:test-3022"
+    },
+    {
+      "group": "advice_guidance",
+      "id": "syrinesmati_question_response:test-5128"
+    },
+    {
+      "group": "advice_guidance",
+      "id": "syrinesmati_question_response:test-4426"
+    },
+    {
+      "group": "cultural",
+      "id": "tunisian_proverbs:445"
+    },
+    {
+      "group": "cultural",
+      "id": "tunisian_proverbs:660"
+    },
+    {
+      "group": "cultural",
+      "id": "tunisian_proverbs:848"
+    },
+    {
+      "group": "cultural",
+      "id": "tunisian_proverbs:467"
+    },
+    {
+      "group": "cultural",
+      "id": "tunisian_proverbs:893"
+    },
+    {
+      "group": "cultural",
+      "id": "tunisian_proverbs:419"
+    },
+    {
+      "group": "emotional_support",
+      "id": "syrinesmati_question_response:test-2970"
+    },
+    {
+      "group": "emotional_support",
+      "id": "syrinesmati_question_response:test-1310"
+    },
+    {
+      "group": "emotional_support",
+      "id": "syrinesmati_question_response:test-6014"
+    },
+    {
+      "group": "emotional_support",
+      "id": "syrinesmati_question_response:test-3404"
+    },
+    {
+      "group": "emotional_support",
+      "id": "syrinesmati_question_response:test-5407"
+    },
+    {
+      "group": "emotional_support",
+      "id": "syrinesmati_question_response:test-2366"
+    },
+    {
+      "group": "everyday_conversation",
+      "id": "syrinesmati_question_response:test-5069"
+    },
+    {
+      "group": "everyday_conversation",
+      "id": "syrinesmati_question_response:test-87"
+    },
+    {
+      "group": "everyday_conversation",
+      "id": "syrinesmati_question_response:test-4629"
+    },
+    {
+      "group": "everyday_conversation",
+      "id": "syrinesmati_question_response:test-2196"
+    },
+    {
+      "group": "everyday_conversation",
+      "id": "syrinesmati_question_response:test-896"
+    },
+    {
+      "group": "everyday_conversation",
+      "id": "syrinesmati_question_response:test-3999"
+    },
+    {
+      "group": "opinions_recommendations",
+      "id": "syrinesmati_question_response:test-1165"
+    },
+    {
+      "group": "opinions_recommendations",
+      "id": "syrinesmati_question_response:test-2423"
+    },
+    {
+      "group": "opinions_recommendations",
+      "id": "syrinesmati_question_response:test-2916"
+    },
+    {
+      "group": "opinions_recommendations",
+      "id": "syrinesmati_question_response:test-168"
+    },
+    {
+      "group": "opinions_recommendations",
+      "id": "syrinesmati_question_response:test-988"
+    },
+    {
+      "group": "opinions_recommendations",
+      "id": "syrinesmati_question_response:test-2518"
+    },
+    {
+      "group": "storytelling",
+      "id": "syrinesmati_question_response:test-630"
+    },
+    {
+      "group": "storytelling",
+      "id": "syrinesmati_question_response:test-2118"
+    },
+    {
+      "group": "storytelling",
+      "id": "syrinesmati_question_response:test-2900"
+    },
+    {
+      "group": "storytelling",
+      "id": "syrinesmati_question_response:test-1759"
+    },
+    {
+      "group": "storytelling",
+      "id": "syrinesmati_question_response:test-2367"
+    },
+    {
+      "group": "storytelling",
+      "id": "syrinesmati_question_response:test-1531"
+    },
+    {
+      "group": "student_life",
+      "id": "syrinesmati_question_response:test-468"
+    },
+    {
+      "group": "student_life",
+      "id": "syrinesmati_question_response:test-2608"
+    },
+    {
+      "group": "student_life",
+      "id": "syrinesmati_question_response:test-179"
+    },
+    {
+      "group": "student_life",
+      "id": "syrinesmati_question_response:test-88"
+    },
+    {
+      "group": "student_life",
+      "id": "syrinesmati_question_response:test-2046"
+    },
+    {
+      "group": "student_life",
+      "id": "syrinesmati_question_response:test-4142"
+    }
+  ],
+  "selection": "lowest sha256(row id) within group",
+  "source": "frozen validation subset"
+}

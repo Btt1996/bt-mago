@@ -1,0 +1,91 @@
+{
+  "counts": {
+    "by_language": {
+      "aeb": 14188,
+      "mixed": 13
+    },
+    "by_script": {
+      "arabic": 12932,
+      "latin": 13,
+      "mixed": 1256
+    },
+    "by_source": {
+      "mago_attested_lexicon": 260,
+      "mago_pilot_assets": 278,
+      "syrinesmati_question_response": 12486,
+      "tunisian_official_curriculum": 275,
+      "tunisian_proverbs": 902
+    },
+    "by_task": {
+      "advice_guidance": 2939,
+      "conjugation": 172,
+      "cultural_knowledge": 3430,
+      "curriculum": 275,
+      "emotional_support": 628,
+      "everyday_conversation": 783,
+      "general_knowledge": 1627,
+      "meaning": 326,
+      "opinions_recommendations": 715,
+      "proverb_explanation": 902,
+      "storytelling": 480,
+      "student_life": 795,
+      "task_oriented": 1089,
+      "uncertainty": 40
+    },
+    "by_tier": {
+      "cultural": 902,
+      "knowledge": 275,
+      "provisional": 149,
+      "synthetic_conversations": 12486,
+      "verified_conjugation": 129,
+      "verified_lexicon": 260
+    },
+    "total": 14201,
+    "train": 12345,
+    "validation": 1856
+  },
+  "files": {
+    "train": {
+      "bytes": 13204612,
+      "path": "data/train.jsonl",
+      "sha256": "7832b899703e1e97c7b61b025c92304ac76f5fbe39884f581560a7b216eaffd7"
+    },
+    "validation": {
+      "bytes": 1962600,
+      "path": "data/validation.jsonl",
+      "sha256": "806bec3a95504cb69bc7549f6b5904a7a59497bf38d2b0918a44a7425951c97b"
+    }
+  },
+  "inputs": {
+    "mago_attested_lexicon": 277,
+    "mago_pilot_assets": 285,
+    "syrinesmati_question_response": 31669,
+    "tunisian_official_curriculum": 289,
+    "tunisian_proverbs": 999
+  },
+  "raw_sha256": {
+    "curriculum_chapters.csv": "4ac6cb9877c6376966f12545f5d2662cdcc7ce4982e6d93845af7ba2857e8a4e",
+    "proverbs.csv": "07a7a27da193dc58ede699669086ec8bf643a5d9952d63fb402b69a76bd38b9d",
+    "syrine-test.parquet": "5bbda577a8b8c8315b3629aa667e5b84b9cca31b5bd51326e575fc6aaa55f7f9",
+    "syrine-train.parquet": "49dea747a04c4e397c25aa8cf7317bc31faae6811ffef323458818e198a70367"
+  },
+  "rejections": {
+    "dedup:exact_instruction": 7785,
+    "dedup:exact_pair": 1662,
+    "dedup:near_instruction_jaccard_0.90": 163,
+    "mago_attested_lexicon:held_out_verb_form": 17,
+    "mago_pilot_assets:held_out_verb_form": 4,
+    "syrinesmati_question_response:boilerplate": 70,
+    "syrinesmati_question_response:held_out_verb_form": 8819,
+    "syrinesmati_question_response:pii_pattern": 19,
+    "syrinesmati_question_response:too_short": 23,
+    "syrinesmati_question_response:unverified_explicit": 657,
+    "tunisian_official_curriculum:held_out_verb_form": 11,
+    "tunisian_official_curriculum:pii_pattern": 1,
+    "tunisian_proverbs:held_out_verb_form": 50,
+    "tunisian_proverbs:too_short": 35,
+    "tunisian_proverbs:unverified_explicit": 2
+  },
+  "tokenizer": "Qwen/Qwen3-4B-Instruct-2507",
+  "tokens_user_plus_assistant": 1416901
+}

@@ -1,0 +1,172 @@
+{
+  "base_model_planned": "Qwen/Qwen3-4B-Instruct-2507",
+  "big_dataset_manifest_sha256": "6544e359c8e4ff8f40c9a302928c6dfde820982f2f6436994384488ff4a11ec9",
+  "contamination": {
+    "dev_8grams": 65,
+    "dev_rows": 60,
+    "dev_sha256": "f1601281c78e49e03f60e8494f7b7a9f249ddee61f245e79c52271601e9dd7e5",
+    "held_out_file_sha256": "f39a7dcbf47566b3fce85189a1d70427d3fd465289d13e49c8b5f8b6cd16b7ff",
+    "held_out_forms_screened": 678,
+    "held_out_ref": "mission6-generalisation-test:benchmark/generalisation/held_out_verbs.jsonl",
+    "held_out_verbs": 47,
+    "kept_row_collisions": 0,
+    "sealed_or_acceptance2": "never read; not checked here"
+  },
+  "counts": {
+    "train": {
+      "by_script": {
+        "arabic": 3668,
+        "latin": 13,
+        "mixed": 599
+      },
+      "by_source": {
+        "mago_attested_lexicon": 249,
+        "mago_pilot_assets": 257,
+        "syrinesmati_question_response": 2904,
+        "tunisian_proverbs": 870
+      },
+      "by_task": {
+        "advice_guidance": 743,
+        "conjugation": 158,
+        "emotional_support": 405,
+        "everyday_conversation": 557,
+        "meaning": 312,
+        "opinions_recommendations": 319,
+        "proverb_explanation": 870,
+        "storytelling": 348,
+        "student_life": 532,
+        "uncertainty": 36
+      },
+      "by_tier": {
+        "cultural": 870,
+        "provisional": 139,
+        "synthetic_conversations": 2904,
+        "verified_conjugation": 118,
+        "verified_lexicon": 249
+      },
+      "effective_by_tier": {
+        "cultural": 870,
+        "provisional": 139,
+        "synthetic_conversations": 2904,
+        "verified_conjugation": 354,
+        "verified_lexicon": 498
+      },
+      "effective_rows": 4765,
+      "rows": 4280
+    },
+    "validation": {
+      "by_script": {
+        "arabic": 536,
+        "mixed": 48
+      },
+      "by_source": {
+        "mago_attested_lexicon": 11,
+        "mago_pilot_assets": 21,
+        "syrinesmati_question_response": 520,
+        "tunisian_proverbs": 32
+      },
+      "by_task": {
+        "advice_guidance": 135,
+        "conjugation": 14,
+        "emotional_support": 87,
+        "everyday_conversation": 119,
+        "meaning": 14,
+        "opinions_recommendations": 37,
+        "proverb_explanation": 32,
+        "storytelling": 61,
+        "student_life": 81,
+        "uncertainty": 4
+      },
+      "by_tier": {
+        "cultural": 32,
+        "provisional": 10,
+        "synthetic_conversations": 520,
+        "verified_conjugation": 11,
+        "verified_lexicon": 11
+      },
+      "effective_by_tier": {
+        "cultural": 32,
+        "provisional": 10,
+        "synthetic_conversations": 520,
+        "verified_conjugation": 11,
+        "verified_lexicon": 11
+      },
+      "effective_rows": 584,
+      "rows": 584
+    }
+  },
+  "evaluation_protocol_sha256": "479dadbcea0e944f6e76f778f688b923790fcb1ae069bb6cc0d681874245b3e9",
+  "excluded_tiers": [
+    "knowledge"
+  ],
+  "exclusion_rule_order": [
+    "tier_knowledge_curriculum_not_pilot",
+    "medical_health_keyword",
+    "factual_synthetic_task",
+    "procedural_task_oriented",
+    "legal_admin_finance_keyword",
+    "numeric_date_price_specific_in_answer"
+  ],
+  "exclusions": {
+    "train": {
+      "factual_synthetic_task": 3632,
+      "legal_admin_finance_keyword": 233,
+      "medical_health_keyword": 2789,
+      "numeric_date_price_specific_in_answer": 317,
+      "procedural_task_oriented": 830,
+      "tier_knowledge_curriculum_not_pilot": 264
+    },
+    "validation": {
+      "factual_synthetic_task": 677,
+      "legal_admin_finance_keyword": 27,
+      "medical_health_keyword": 404,
+      "numeric_date_price_specific_in_answer": 42,
+      "procedural_task_oriented": 111,
+      "tier_knowledge_curriculum_not_pilot": 11
+    }
+  },
+  "files": {
+    "train": {
+      "bytes": 4359009,
+      "path": "data/train.jsonl",
+      "rows": 4280,
+      "sha256": "a8672b25d6fcd6ef83d42fcd4266fe1060414e981fb55c3e42e988f5bdc8feb3"
+    },
+    "validation": {
+      "bytes": 607420,
+      "path": "data/validation.jsonl",
+      "rows": 584,
+      "sha256": "f9033007250a2449ded4cc0345b30c3e9fc024763bbed5a058710b77a608a441"
+    }
+  },
+  "frozen": "2026-12-13",
+  "inputs_big_dataset": {
+    "train": {
+      "rows": 12345,
+      "sha256": "7832b899703e1e97c7b61b025c92304ac76f5fbe39884f581560a7b216eaffd7"
+    },
+    "validation": {
+      "rows": 1856,
+      "sha256": "806bec3a95504cb69bc7549f6b5904a7a59497bf38d2b0918a44a7425951c97b"
+    }
+  },
+  "native_prompts": {
+    "count": 42,
+    "sha256": "3a7c154df6de93dad05b6fdb9db5d0540948db960076ace9a46b3f627722d973"
+  },
+  "repeat_count_by_tier_train": {
+    "cultural": 1,
+    "provisional": 1,
+    "synthetic_conversations": 1,
+    "verified_conjugation": 3,
+    "verified_lexicon": 2
+  },
+  "scripts_sha256": {
+    "build_subset.py": "885657e79f7211ba5509e569b8ff2d62cd36db82169dc1aef033f26e08beb735",
+    "train_pilot.py": "663a783d1b2caf54acc15968748b5024fa1521bc726777a3a87b9327e4368cff",
+    "verify_subset.py": "9726d5cca2243570824eea075198dc1dcf4e058a253dd8b5b529cb01aae63e0b"
+  },
+  "subset": "mago pilot gates frozen tier-weighted subset v1",
+  "training_run": "none; needs Ahmed explicit approval",
+  "validation_repeat_count": 1
+}

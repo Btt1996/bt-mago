@@ -19,6 +19,7 @@ from fastapi.responses import JSONResponse, StreamingResponse
 from pydantic import BaseModel, Field, field_validator
 
 from .attestation import gate_reply
+from .morphology import morphology_reply
 from .store import SQLiteStore
 
 logger = logging.getLogger("mago.aud007")
@@ -431,9 +432,18 @@ def del_conv(cid: str, request: Request,
 
 def _prepare_chat(request: Request, body: ChatIn, session: dict):
     rate_limit(request)
-    # Decide the deterministic gate first so cited/uncertain replies do not
-    # consume provider budget. They have their own persistent abuse quota.
-    deterministic = gate_reply(body.message, body.language)
+    # Decide deterministic local replies first so table/cited/uncertain
+    # replies do not consume provider budget. They have their own persistent
+    # abuse quota. Explicit morphology goes first because the lexical
+    # gate's identity pattern would otherwise misread e.g. "What is the
+    # imperative of ja in Derja?" as an identity question; morphology
+    # declines meaning/translation cues and any text without a morphology
+    # cue, so explicit lexical requests still reach the attestation gate.
+    # Explicit Derja morphology abstains locally rather than falling
+    # through to a provider that could invent forms.
+    deterministic = morphology_reply(body.message, body.language)
+    if deterministic is None:
+        deterministic = gate_reply(body.message, body.language)
     quotas = [("gate", GATE_QUOTA_LIMIT, GATE_QUOTA_WINDOW)
               if deterministic is not None else
               ("provider", PROVIDER_QUOTA_LIMIT, PROVIDER_QUOTA_WINDOW)]

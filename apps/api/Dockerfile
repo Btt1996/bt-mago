@@ -22,6 +22,7 @@ COPY apps/api/app ./app
 COPY apps/api/scripts ./scripts
 COPY corpus/attestation_gate.py corpus/attested_lexicon.json corpus/knowledge_base.jsonl ./corpus/
 COPY corpus/data/seed_examples.jsonl ./corpus/data/
+COPY corpus/collection/conjugation/tables.jsonl ./corpus/collection/conjugation/
 ENV MAGO_CORPUS_DIR=/app/corpus
 ENV MAGO_DB_PATH=/app/data/mago.sqlite3
 RUN mkdir -p /app/data
