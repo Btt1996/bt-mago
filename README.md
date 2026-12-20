@@ -1,4 +1,4 @@
-<p align="center"><img src="https://raw.githubusercontent.com/Btt1996/bt-design/main/assets/icons/mago-gpt-fluid-85-15-1024.png" alt="BT MAGO icon" width="128" /></p>
+<p align="center"><img src="https://raw.githubusercontent.com/Btt1996/bt-design/main/assets/icons/bt-mago-fluid-85-15-1024.png" alt="BT MAGO icon" width="128" /></p>
 
 ![BT MAGO — Intelligence born in Carthage](docs/images/mago-brand-hero.jpg)
 
